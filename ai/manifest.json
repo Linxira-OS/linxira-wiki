@@ -236,6 +236,16 @@
       "privilege": "polkit"
     },
     {
+      "detail": "https://github.com/Linxira-OS/linxira-shell",
+      "lifecycle": "active",
+      "name": "linxira-shell",
+      "owns": [
+        "shell-profiles",
+        "starship-themes",
+        "terminal-color-schemes"
+      ]
+    },
+    {
       "desc": "Canonical artwork and visual identity for Linxira OS",
       "detail": "https://github.com/Linxira-OS/linxira-artwork",
       "lifecycle": "active",
