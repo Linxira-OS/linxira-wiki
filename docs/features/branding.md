@@ -16,9 +16,13 @@ Linxira OS 使用自有品牌标识，完全独立于上游发行版。
 
 ### 壁纸
 
-- 深色主题: `linxira-wallpaper-dark.svg`
-- 浅色主题: `linxira-wallpaper-light.svg`
-- KDE 壁纸主题: `usr/share/wallpapers/LinxiraOS/`
+深色是默认主题；壁纸保持低对比，不在图标区放亮面或文字。
+
+| 名称 | 源文件 | KDE 主题 |
+|------|--------|----------|
+| Origin Deep（默认深色） | `origin-deep.svg` | `usr/share/wallpapers/LinxiraOS/` |
+| Origin Glass（深色玻璃） | `origin-glass.svg` | `usr/share/wallpapers/LinxiraOS-glass/` |
+| Origin Light（浅色） | `origin-light.svg` | `usr/share/wallpapers/LinxiraOS-light/` |
 
 ### 品牌色
 

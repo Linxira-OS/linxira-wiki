@@ -16,9 +16,14 @@ All brand assets live in the `linxira-artwork` repository.
 
 ### Wallpapers
 
-- Dark theme: `linxira-wallpaper-dark.svg`
-- Light theme: `linxira-wallpaper-light.svg`
-- KDE wallpaper theme: `usr/share/wallpapers/LinxiraOS/`
+Dark is the default; wallpapers stay low-contrast and keep text and bright
+shapes out of the icon area.
+
+| Name | Source | KDE theme |
+|------|--------|-----------|
+| Origin Deep (default dark) | `origin-deep.svg` | `usr/share/wallpapers/LinxiraOS/` |
+| Origin Glass (dark glass) | `origin-glass.svg` | `usr/share/wallpapers/LinxiraOS-glass/` |
+| Origin Light (light) | `origin-light.svg` | `usr/share/wallpapers/LinxiraOS-light/` |
 
 ### Brand colours
 
