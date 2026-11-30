@@ -13,7 +13,7 @@ transactions, `sudo` or `pkexec`.
 
 ## Responsibility boundaries
 
-**It owns**: the five pages (Home, Status, Terminal, System, Help), Live vs installed
+**It owns**: the six pages (Home, Status, Terminal, News, System, Help), Live vs installed
 detection, health and first-completion state, language selection, the show-at-login
 preference, the fixed launcher allowlist, and handing `linxira-config` subcommands to
 a terminal.
@@ -41,7 +41,7 @@ The menu entry is `/usr/bin/linxira-welcome`; the autostart entry appends
 `--autostart`. With `--autostart`, Welcome exits immediately if you cleared
 **Show Welcome at login** on the Help page.
 
-The five pages:
+The six pages:
 
 - **Home.** Live shows the install banner; clicking install writes the selected UI
   language to `/tmp/linxira-installer-lang` and starts
@@ -60,6 +60,11 @@ The five pages:
   zsh the button opens Quick System Runtime Setup with `--select`; the transaction
   stays there. If the shell is already installed but is not your login shell, the
   button only copies `chsh -s /usr/bin/fish` (with the chosen path) to the clipboard.
+  The four profiles and Starship themes belong to [Shell profiles](shell.md).
+- **News.** Reads `news.json` from the website and shows only announcements with
+  `welcome: true` (release notes, update notes and news), at most 12. Simplified
+  Chinese shows the Chinese title; every other language shows the English title.
+  Offline or request failures show only the fallback link, never an error dialog.
 - **System.** Reads the capability manifest installed by `linxira-config-hub` and
   renders only commands carrying `welcome` metadata. Each tile opens the matching
   `linxira-config` subcommand in a terminal. Mutating entries are skipped unless they
@@ -71,6 +76,10 @@ The five pages:
 The language selector offers English, Simplified Chinese, Traditional Chinese, German,
 Spanish, French, Japanese, Korean, Brazilian Portuguese and Russian. The choice is
 persisted; unsupported locales fall back to English.
+
+Dark / light follows the desktop color-scheme; there is no separate theme switch.
+A dark system preference selects the dark palette and a light preference selects
+the light palette.
 
 ## When root is needed
 

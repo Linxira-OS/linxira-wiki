@@ -90,6 +90,7 @@ plugins:
             项目总览: Software
             索引: Index
             系统入口: System entry
+            Shell 配置: Shell profiles
             欢迎中心: Welcome
             更新助手: Update
             恢复诊断: Recovery
@@ -127,6 +128,7 @@ nav:
       - 索引: software/index.md
       - 系统入口:
           - Config CLI: software/config.md
+          - Shell 配置: software/shell.md
           - Components: software/components.md
           - 欢迎中心: software/welcome.md
           - 更新助手: software/update.md

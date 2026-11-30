@@ -12,7 +12,7 @@
 
 ## 职责边界
 
-**归它**：首页、状态、终端、系统、帮助五个固定页面；Live / 已安装判断；
+**归它**：首页、状态、终端、新闻、系统、帮助六个固定页面；Live / 已安装判断；
 健康与首次完成状态；系统语言选择；登录时是否显示；固定启动器白名单；
 把 `linxira-config` 的子命令送进终端。
 
@@ -38,7 +38,7 @@ linxira-welcome --autostart  # 登录自启动条目使用的形式
 执行 `/usr/bin/linxira-welcome --autostart`。带 `--autostart` 启动时，如果在
 「帮助」页取消了「登录时显示欢迎中心」，程序会直接退出。
 
-五个页面：
+六个页面：
 
 - **首页**。Live 环境显示安装横幅：点「安装 Linxira OS」会先把当前界面语言写入
   `/tmp/linxira-installer-lang`，再启动 `/usr/local/bin/linxira-installer-shell`，
@@ -52,7 +52,11 @@ linxira-welcome --autostart  # 登录自启动条目使用的形式
 - **终端**。bash 是系统基线与默认登录 shell，始终安装；fish、nushell、zsh 未安装时
   按钮会带着 `--select` 打开快速配置系统运行时，安装事务留在那个应用里完成。
   shell 已安装但不是当前登录 shell 时，按钮只是把 `chsh -s /usr/bin/fish`
-  （按所选 shell 替换路径）复制到剪贴板，由你自己执行。
+  （按所选 shell 替换路径）复制到剪贴板，由你自己执行。四套 profile 与
+  Starship 主题归 [Shell 配置](shell.md)。
+- **新闻**。读取官网的 `news.json`，只显示 `welcome: true` 的公告（发布说明、
+  更新内容、新闻），最多 12 条。简体中文显示中文标题，其他语言一律显示英文
+  标题；离线或请求失败时只显示回退链接，不弹错误对话框。
 - **系统**。读取 `linxira-config-hub` 安装的能力清单，只渲染带 `welcome` 元数据的
   命令；每个磁贴都在终端里打开对应的 `linxira-config` 子命令。标记为会改系统的
   条目只有显式 opt-in 才出现；笔记本专用的条目在非便携机箱且没有 `BAT*` 设备时隐藏。
@@ -61,6 +65,9 @@ linxira-welcome --autostart  # 登录自启动条目使用的形式
 
 右上角的语言选择器提供英语、简体中文、繁体中文、德语、西班牙语、法语、日语、
 韩语、巴西葡萄牙语和俄语；选择会持久化，未列出的系统语言回退到英语。
+
+深色 / 浅色跟随桌面的 color-scheme，不提供独立的主题开关：系统偏好深色时
+Welcome 用深色调色板，偏好浅色时用浅色调色板。
 
 ## 何时需要 root
 

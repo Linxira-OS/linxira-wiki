@@ -14,6 +14,7 @@ The programs you meet first, from first boot onward.
 | Page | What it is |
 |---|---|
 | [Welcome](welcome.md) | The fixed entry screen: reads catalog and installation receipts, shows workstation state, launches a whitelisted set of tools |
+| [Shell profiles](shell.md) | Reviewed bash / fish / zsh / nushell profiles and Starship themes |
 | [Completion Agent](completion-agent.md) | Presents the plan for finishing setup on first online start, and delegates the actual transactions |
 | [Gaming Manager](gaming-manager.md) | Game library, compatibility launching and per-user backup |
 
@@ -71,6 +72,7 @@ Zeta and Linxira Bio SDK are external products, not Linxira OS system components
 The [ownership and lifecycle](#ownership-and-lifecycle) table below is the full repository map. In daily use you only need a few user-facing entry points:
 
 - [Config](config.md) — change settings, inspect network and SSH, mirrors; the enablement entry point for daemons
+- [Shell profiles](shell.md) — reviewed bash / fish / zsh / nushell profiles and Starship themes
 - [Components](components.md) — install software and every transaction that needs root
 - [Welcome](welcome.md) — first start and the status entry point
 - [Update](update.md) — check for and apply system updates, tray notifications, the snapshot-integrated update side
@@ -105,6 +107,7 @@ The `owns` and `lifecycle` columns below come from `linxira-os/governance/reposi
 | [`linxira-crash-watch`](https://github.com/Linxira-OS/linxira-crash-watch) | crash-diagnosis、crash-window、debug-workspace | active |
 | [`linxira-welcome`](https://github.com/Linxira-OS/linxira-welcome) | welcome-status、lifecycle-guidance、fixed-tool-routing | active |
 | [`linxira-config-hub`](https://github.com/Linxira-OS/linxira-config-hub) | linxira-cli、diagnostics、runtime-adapters、source-adapters、ssh-network-plans | active |
+| [`linxira-shell`](https://github.com/Linxira-OS/linxira-shell) | shell-profiles、starship-themes、terminal-color-schemes | active |
 | [`linxira-artwork`](https://github.com/Linxira-OS/linxira-artwork) | brand-assets、terminal-artwork、visual-policy | active |
 | [`linxira-hooks`](https://github.com/Linxira-OS/linxira-hooks) | pacman-hooks、reboot-state | review-required |
 | [`linxira-wiki`](https://github.com/Linxira-OS/linxira-wiki) | user-documentation | active |

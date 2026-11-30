@@ -6,6 +6,7 @@
 本页是全表。日常只需要记住几个直接面向用户的入口：
 
 - [Config CLI](config.md) —— 改设置、查网络与 SSH、镜像源、守护的启用入口
+- [Shell 配置](shell.md) —— bash / fish / zsh / nushell 的受审查 profile 与 Starship 主题
 - [Components](components.md) —— 装软件与一切需要 root 的事务
 - [Welcome](welcome.md) —— 首次启动与状态入口
 - [更新助手](update.md) —— 检查与应用系统更新、托盘提醒、快照一体化的更新侧
@@ -17,7 +18,7 @@
 
 | 分组 | 页面 |
 |---|---|
-| 系统入口 | [Config CLI](config.md)、[Components](components.md)、[Welcome](welcome.md)、[更新助手](update.md)、[恢复诊断](recovery.md)、[崩溃监视](crash-watch.md)、[工作区守护](workspace-guard.md) |
+| 系统入口 | [Config CLI](config.md)、[Shell 配置](shell.md)、[Components](components.md)、[Welcome](welcome.md)、[更新助手](update.md)、[恢复诊断](recovery.md)、[崩溃监视](crash-watch.md)、[工作区守护](workspace-guard.md) |
 | 软件管理 | [Package Center](package-center.md)、[Component Manager](component-manager.md)、[Completion Agent](completion-agent.md)、[Gaming Manager](gaming-manager.md) |
 | 硬件与内核 | [HWD Detector](hwd-detector.md)、[Hardware Driver Manager](hardware-driver-manager.md)、[Kernel Manager](kernel-manager.md) |
 | 数据与签名 | [Catalog](catalog.md)、[Keyring](keyring.md) |
@@ -52,6 +53,7 @@
 | [`linxira-crash-watch`](https://github.com/Linxira-OS/linxira-crash-watch) | crash-diagnosis、crash-window、debug-workspace | active |
 | [`linxira-welcome`](https://github.com/Linxira-OS/linxira-welcome) | welcome-status、lifecycle-guidance、fixed-tool-routing | active |
 | [`linxira-config-hub`](https://github.com/Linxira-OS/linxira-config-hub) | linxira-cli、diagnostics、runtime-adapters、source-adapters、ssh-network-plans | active |
+| [`linxira-shell`](https://github.com/Linxira-OS/linxira-shell) | shell-profiles、starship-themes、terminal-color-schemes | active |
 | [`linxira-artwork`](https://github.com/Linxira-OS/linxira-artwork) | brand-assets、terminal-artwork、visual-policy | active |
 | [`linxira-hooks`](https://github.com/Linxira-OS/linxira-hooks) | pacman-hooks、reboot-state | review-required |
 | [`linxira-wiki`](https://github.com/Linxira-OS/linxira-wiki) | user-documentation | active |
