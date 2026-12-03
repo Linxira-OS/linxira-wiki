@@ -45,7 +45,7 @@
     {% if config.extra.alternate %}
       {% include "partials/alternate.html" %}
     {% endif %}
-    <a class="md-header__button wiki-main-link" href="https://linxira-os.github.io/zh/" title="返回 Linxira OS 主站">← 主站</a>
+    <a class="md-header__button wiki-main-link" href="https://linxira-os.github.io/" title="返回 Linxira OS 主站">← 主站</a>
     {% if "material/search" in config.plugins %}
       {% set search = config.plugins["material/search"] | attr("config") %}
       {% if search.enabled %}
