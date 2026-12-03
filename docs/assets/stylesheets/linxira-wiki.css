@@ -127,3 +127,16 @@
 .md-typeset .headerlink:hover {
   color: var(--t-brand);
 }
+
+
+/* Header shortcut back to the main Linxira OS site. */
+.wiki-main-link {
+  width: auto !important;
+  padding: 0 .65rem !important;
+  font-family: var(--t-font-mono);
+  font-size: .68rem;
+  letter-spacing: .06em;
+  color: var(--md-default-fg-color--light);
+  text-decoration: none;
+}
+.wiki-main-link:hover { color: var(--md-accent-fg-color); }
