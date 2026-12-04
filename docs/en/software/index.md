@@ -58,6 +58,33 @@ Read-only detection first, then policy and plans.
 | [Agent Skills](agent-skills.md) | Scoped `SKILL.md` context that teaches an agent how a subsystem works |
 | [WSL](wsl.md) | The Linxira toolchain as a WSL2 rootfs distribution, without kernel, firmware or bootloader |
 
+## Product inclusion policy
+
+What an image carries is decided by the **installation scope**, not by whether a
+user selects a software category:
+
+| Product | Desktop ISO (Plasma / COSMIC) | Headless ISO (full / minimal) | WSL | Distribution |
+|---|---|---|---|---|
+| Zeta | **Bundled** as the `linxira-zeta` suite: meta package + `linxira-zeta-c-bin` + `linxira-zeta-ide` | Not bundled | Not bundled | Built into the desktop image; elsewhere install npm `@linxiraos/zeta` |
+| Bio SDK | Not bundled | Not bundled | Not bundled | Install from Bioconda / PyPI / GitHub Releases |
+
+Zeta follows the desktop only. `linxira-zeta` is a dependency-only meta package;
+the real weight is `linxira-zeta-c-bin` (`zetacode`) and `linxira-zeta-ide`
+(`zetaide`). The c-bin alone is on the order of **300 MiB installed** (~194 MiB
+compressed), and the IDE adds about 19 MiB compressed. Shipping it in every
+image would inflate every release, so server/minimal installs and WSL explicitly
+exclude Zeta.
+
+Bio SDK is an independently distributed bioinformatics product. No default image
+carries it, and it is never auto-selected by the scientific or bioinformatics
+categories. Install it from the upstream Bioconda, PyPI or GitHub Release
+instructions when needed.
+
+!!! note "Policy versus current release"
+    This page describes the build policy. If an already-published image predates
+    it, the download page and release notes remain authoritative; the next
+    desktop image is built with this policy.
+
 ## External products
 
 Zeta and Linxira Bio SDK are external products, not Linxira OS system components. Each page here is an entry point: it states what the product is and where its authoritative documentation lives, then sends you there. The wiki does not carry their usage docs — both products ship and evolve their documentation on their own schedule, so a command reference copied here would only go stale.

@@ -28,7 +28,8 @@ A good share of Linxira's target users — developers who work with AI agents �
 | Software stack | chosen at install time / component-manager | `linxira-component-manager` or `linxira-config stack` (the same chain) |
 | Workspace guard | timer every 30 minutes | not enabled by default (see below) |
 | Network management | NetworkManager | managed on the Windows side; the image deliberately installs no NetworkManager |
-| Zeta | full binary package (desktop route) | not shipped; use the npm package `@linxiraos/zeta`, which needs `nodejs` / `npm` installed first |
+| Zeta | desktop editions bundle the `linxira-zeta` suite; server/minimal do not | **not shipped**; use npm `@linxiraos/zeta` when needed, after installing `nodejs` / `npm` |
+| Bio SDK | not bundled | **not shipped**; install it from Bioconda / PyPI / GitHub as documented upstream |
 
 **What the workspace guard means in WSL**: a WSL VM is shut down by Windows when no process is running, and systemd timers only fire while it runs — "a snapshot every 30 minutes" degrades into "a snapshot while a session is active". The image therefore leaves the guard off by default. Users who want it can run `sudo linxira-config workspace-guard enable` manually, but should understand the trigger conditions.
 
@@ -56,7 +57,7 @@ The full list is `wsl-packages.x86_64` in the repository, currently **37 explici
 
 - **Base and everyday CLI**: `base`, `curl`, `ca-certificates` (declared explicitly; the build asserts that the root certificate store exists and holds a sane number of certificates), `git`, `wget`, `nano`, `less`, `man-db`, `man-pages`, `bash-completion`, `unzip`, `zip`, `which`, `rsync`, `dnsutils`, `jq`, `fastfetch`, `openssh`, `sudo`, `btrfs-progs`, `archlinux-keyring`, `linxira-keyring`.
 - **First-party toolchain and brand assets**: `linxira-components`, `linxira-component-manager`, `linxira-config` (Config Hub), `linxira-recovery-diagnostics`, `linxira-update`, `linxira-wiki`, `linxira-catalog`, `linxira-completion-agent`, `linxira-crash-watch`, `linxira-hooks`, `linxira-gaming-manager`, `linxira-hardware-driver-manager`, `linxira-package-center`, `linxira-welcome`, `linxira-artwork`.
-- **Deliberately absent**: kernel, firmware and bootloader; NetworkManager; the Zeta binary package; any Node runtime; any desktop session.
+- **Deliberately absent**: kernel, firmware and bootloader; NetworkManager; the Zeta suite (`linxira-zeta*`); Bio SDK (`linxira-bio-sdk*`); any Node runtime; any desktop session. Both products are explicitly excluded, not merely "not installed yet"; otherwise the WSL release would inherit desktop-bundle size.
 
 `linxira-update` depends on Qt6 (`python-pyqt6`, `qt6-svg`), so its window can display directly under Win11 + WSLg.
 

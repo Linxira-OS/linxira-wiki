@@ -37,13 +37,30 @@ surface does not mean changing state.
 
 **It does not own**:
 
-- It is not a Linxira OS system component. It is absent from the `linxira-os` repository
+- It is not a Linxira OS system base. It is absent from the `linxira-os` repository
   governance list and the software ownership table; system installation, updates, drivers
-  and desktop integration belong to the respective Linxira OS repositories.
+  and desktop integration belong to the respective Linxira OS repositories. Desktop images
+  still preinstall it as an add-on suite under the policy below.
 - It does not define the upstream runtime. OMP is the runtime tree it integrates; Pi and
   Pi Web are semantic-port sources, never raw merge sources.
 - Internal development and product-process documentation (`document/`) is not user-facing
   and is not packaged.
+
+## Distribution scope
+
+| Installation scope | Zeta |
+|---|---|
+| Desktop ISO (Plasma / COSMIC) | **Bundled** as `linxira-zeta` suite: meta package + `linxira-zeta-c-bin` + `linxira-zeta-ide` |
+| Headless ISO (full) | Not bundled |
+| Headless ISO (minimal Arch) | Not bundled |
+| WSL | Not bundled; use npm `@linxiraos/zeta` when needed |
+
+`linxira-zeta` is a dependency-only meta package with no payload. `linxira-zeta-c-bin`
+provides `zetacode`, and `linxira-zeta-ide` provides `zetaide`. The c-bin alone is on
+the order of **300 MiB installed** (~194 MiB compressed), and the IDE adds about
+19 MiB compressed. The desktop image must install offline, so all three packages ride in
+its offline repository; server, minimal and WSL installs skip them to avoid inflating every
+release. Zeta Terminal remains opt-in and is not part of the default bundle.
 
 ## How to use
 

@@ -30,11 +30,27 @@ Zeta 是构建在 OMP 运行时之上的 Bun 原生编码 agent 发行版。它�
 
 **不归它**：
 
-- 不是 Linxira OS 的系统组件。它不在 `linxira-os` 的仓库治理清单与软件所有权表中，
-  系统安装、更新、驱动与桌面集成由各自的 Linxira OS 仓库负责。
+- 不是 Linxira OS 的系统底座。它不在 `linxira-os` 的仓库治理清单与软件所有权表中，
+  系统安装、更新、驱动与桌面集成由各自的 Linxira OS 仓库负责；但桌面镜像会按
+  产品策略把它作为附加套件预装（见下）。
 - 不定义上游运行时本身。OMP 是它集成的运行时树，Pi / Pi Web 只是功能工作的语义
   移植来源，不是原始合并来源。
 - 内部开发与产品流程文档（`document/`）不面向用户，也不随产品发布。
+
+## 发行范围
+
+| 安装范围 | Zeta |
+|---|---|
+| 桌面版 ISO（Plasma / COSMIC） | **预装** `linxira-zeta` 全家桶：元包 + `linxira-zeta-c-bin` + `linxira-zeta-ide` |
+| 无桌面 ISO（完整） | 不预装 |
+| 无桌面 ISO（纯 Arch 最小） | 不预装 |
+| WSL | 不预装；终端场景按需使用 npm `@linxiraos/zeta` |
+
+`linxira-zeta` 本身是依赖型元包，不携带文件；`linxira-zeta-c-bin` 提供
+`zetacode`，`linxira-zeta-ide` 提供 `zetaide`。仅 c-bin 的安装体积就在
+**300 MiB 量级**（压缩包约 194 MiB），IDE 再增加约 19 MiB 压缩体积。桌面镜像
+必须离线可用，所以三个包都随 ISO 的离线仓库分发；服务器、最小安装和 WSL 不装，
+避免每个 release 都为非桌面场景承担这部分体积。Zeta Terminal 仍按需安装，不默认入包。
 
 ## 怎么用
 

@@ -3,6 +3,28 @@
 本 wiki 讨论**每个项目的大体设计流程**：为什么存在、职责边界、何时用哪个、权限模型。
 具体项目的内部设计、数据结构与实现决策不在本 wiki，在各项目自己仓库的 `document/` 目录。
 
+## 产品附带策略
+
+镜像带什么，由**安装范围**决定，不由用户是否勾选某个软件分类决定：
+
+| 产品 | 桌面 ISO（Plasma / COSMIC） | 无桌面 ISO（完整 / 最小） | WSL | 分发方式 |
+|---|---|---|---|---|
+| Zeta | **预装** `linxira-zeta` 全家桶：元包 + `linxira-zeta-c-bin` + `linxira-zeta-ide` | 不预装 | 不预装 | 桌面镜像内置；其他场景可用 npm `@linxiraos/zeta` |
+| Bio SDK | 不预装 | 不预装 | 不预装 | Bioconda / PyPI / GitHub Releases，按上游文档自行安装 |
+
+Zeta 只跟桌面走。`linxira-zeta` 是依赖型元包，真正占体积的是 `linxira-zeta-c-bin`
+（`zetacode`）与 `linxira-zeta-ide`（`zetaide`）：仅 c-bin 的安装体积就在
+**300 MiB 量级**（压缩包约 194 MiB），IDE 再增加约 19 MiB 压缩体积。把它放进所有
+镜像会让每个 release 直接膨胀，因此服务器/最小安装和 WSL 明确排除 Zeta。
+
+Bio SDK 是独立演进的生物信息学产品，任何默认镜像都不带；它不因“科学计算”或
+“生物信息”分类被自动选中。需要时按上游仓库的 Bioconda、PyPI 或 GitHub Release
+说明安装。
+
+!!! note "策略与当前发布物"
+    本页描述构建策略。当前已发布镜像如果早于该策略，附带状态以下载页和发布说明为准；
+    下一次桌面镜像按此策略构建。
+
 本页是全表。日常只需要记住几个直接面向用户的入口：
 
 - [Config CLI](config.md) —— 改设置、查网络与 SSH、镜像源、守护的启用入口

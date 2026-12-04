@@ -49,6 +49,21 @@ resources require it.
 - Browser-only services are connectors, not compute kernels, and the project never stores
   or auto-fills account credentials.
 
+## Distribution scope
+
+Bio SDK is **not preinstalled by any default image**:
+
+| Installation scope | Bio SDK |
+|---|---|
+| Desktop ISO (Plasma / COSMIC) | Not bundled |
+| Headless ISO (full) | Not bundled |
+| Headless ISO (minimal Arch) | Not bundled |
+| WSL | Not bundled |
+
+It is never auto-selected by the scientific or bioinformatics categories. Install it from
+the upstream Bioconda, PyPI or GitHub Release instructions when needed; those distribution
+channels evolve independently of the Linxira system images.
+
 ## How to use
 
 Three user-facing entry points, all built on the same capability contracts:

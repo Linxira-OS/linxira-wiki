@@ -31,6 +31,18 @@ userland.
 Validation images will be labelled **“validation build, not long-term support,
 EOL date”**, kept out of the support matrix and given no long-term promise.
 
+## Product inclusion scope
+
+| Product | Desktop edition (Plasma/COSMIC) | Headless / minimal | WSL |
+|---|---|---|---|
+| Zeta | Bundled as the `linxira-zeta` suite (meta + c-bin + IDE) | Not bundled | Not bundled |
+| Bio SDK | Not bundled | Not bundled | Not bundled |
+
+Zeta follows the desktop only: the c-bin alone is on the order of 300 MiB installed
+(~194 MiB compressed), and the IDE adds about 19 MiB compressed. Shipping the
+suite in non-desktop images would inflate every release. Bio SDK is an
+independently distributed external product and is never part of a default image.
+
 ## Ubuntu timeline
 
 - 26.04 LTS: released 2026-04-23, standard security maintenance until 2031-05,

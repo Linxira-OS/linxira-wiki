@@ -33,7 +33,8 @@ Windows 侧的原生答案。linxira-wsl 把 Linxira 的工具链以 rootfs 发�
 | 软件栈 | 装机时选择 / component-manager | `linxira-component-manager` 或 `linxira-config stack`（同一条链） |
 | 工作区守护 | 定时器每 30 分钟 | 不默认启用（见下） |
 | 网络管理 | NetworkManager | Windows 侧管理，镜像刻意不装 NetworkManager |
-| Zeta | 完整二进制包（桌面路线） | 不预装；用 npm 版 `@linxiraos/zeta`，需先装 `nodejs`/`npm` |
+| Zeta | 仅桌面版预装 `linxira-zeta` 全家桶；服务器/最小不装 | **不预装**；需要时用 npm 版 `@linxiraos/zeta`，先装 `nodejs`/`npm` |
+| Bio SDK | 不预装 | **不预装**；按上游 Bioconda / PyPI / GitHub 说明自行安装 |
 
 **工作区守护在 WSL 里的语义变化**：WSL 虚拟机在没有进程运行时会被 Windows
 关闭，systemd 定时器只在运行期触发——「每 30 分钟快照」会退化成「会话活跃时
@@ -76,8 +77,9 @@ npm i -g @linxiraos/zeta
   `linxira-completion-agent`、`linxira-crash-watch`、`linxira-hooks`、
   `linxira-gaming-manager`、`linxira-hardware-driver-manager`、
   `linxira-package-center`、`linxira-welcome`、`linxira-artwork`。
-- **刻意不含**：内核、固件、引导；NetworkManager；Zeta 二进制包；Node 运行时；
-  任何桌面会话。
+- **刻意不含**：内核、固件、引导；NetworkManager；Zeta 全家桶
+  （`linxira-zeta*`）；Bio SDK（`linxira-bio-sdk*`）；Node 运行时；任何桌面会话。
+  这两类产品都是**显式排除**，不是“还没装”，否则 WSL release 会被桌面套件体积拖大。
 
 `linxira-update` 依赖 Qt6（`python-pyqt6`、`qt6-svg`），在 Win11 + WSLg 下可以
 直接显示界面。
