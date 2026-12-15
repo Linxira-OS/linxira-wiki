@@ -257,6 +257,14 @@
       ]
     },
     {
+      "detail": "https://github.com/Linxira-OS/linxira-plymouth-theme",
+      "lifecycle": "active",
+      "name": "linxira-plymouth-theme",
+      "owns": [
+        "plymouth-boot-theme"
+      ]
+    },
+    {
       "desc": "Pacman hooks for Linxira OS system identification",
       "detail": "https://github.com/Linxira-OS/linxira-hooks",
       "lifecycle": "review-required",
@@ -310,24 +318,24 @@
       "owns": []
     },
     {
-      "detail": "https://github.com/Linxira-OS/extendai-lab-cli",
-      "lifecycle": "independent",
+      "detail": "https://github.com/BOHUYESHAN-APB/extendai-lab-cli",
+      "lifecycle": "deprecated",
       "name": "extendai-lab-cli",
       "owns": [
         "extendai-cli"
       ]
     },
     {
-      "detail": "https://github.com/Linxira-OS/extendai-lab-Studio",
-      "lifecycle": "independent",
+      "detail": "https://github.com/BOHUYESHAN-APB/extendai-lab-Studio",
+      "lifecycle": "deprecated",
       "name": "extendai-lab-Studio",
       "owns": [
         "extendai-studio"
       ]
     },
     {
-      "detail": "https://github.com/Linxira-OS/linxira-pulse",
-      "lifecycle": "independent",
+      "detail": "https://github.com/BOHUYESHAN-APB/linxira-pulse",
+      "lifecycle": "deprecated",
       "name": "linxira-pulse",
       "owns": [
         "ai-assistant"
@@ -342,8 +350,42 @@
       ]
     },
     {
+      "desc": "Linxira Bio SDK - local-first bioinformatics toolkit (CLI + engine)",
+      "detail": "https://github.com/Linxira-OS/linxira-bio-sdk",
+      "lifecycle": "independent",
+      "name": "linxira-bio-sdk",
+      "owns": [
+        "bio-sdk"
+      ]
+    },
+    {
+      "detail": "https://github.com/Linxira-OS/linxira-knowledge-base",
+      "lifecycle": "independent",
+      "name": "linxira-knowledge-base",
+      "owns": [
+        "knowledge-base"
+      ]
+    },
+    {
+      "desc": "Linxira Zeta suite: zetacode, zetaide and Zeta Terminal",
+      "detail": "https://github.com/Linxira-OS/linxira-zeta",
+      "lifecycle": "independent",
+      "name": "linxira-zeta",
+      "owns": [
+        "zeta"
+      ]
+    },
+    {
+      "detail": "https://github.com/Linxira-OS/TSP-sdk",
+      "lifecycle": "independent",
+      "name": "TSP-sdk",
+      "owns": [
+        "tsp-sdk"
+      ]
+    },
+    {
       "detail": "https://github.com/Linxira-OS/linxira-fish-config",
-      "lifecycle": "paused",
+      "lifecycle": "deleted",
       "name": "linxira-fish-config",
       "owns": [
         "fish-shell-configuration"
@@ -351,7 +393,7 @@
     },
     {
       "detail": "https://github.com/Linxira-OS/linxira-zsh-config",
-      "lifecycle": "paused",
+      "lifecycle": "deleted",
       "name": "linxira-zsh-config",
       "owns": [
         "zsh-shell-configuration"
@@ -359,7 +401,7 @@
     },
     {
       "detail": "https://github.com/Linxira-OS/linxira-gnome-settings",
-      "lifecycle": "paused",
+      "lifecycle": "deleted",
       "name": "linxira-gnome-settings",
       "owns": [
         "gnome-desktop-defaults"
@@ -367,7 +409,7 @@
     },
     {
       "detail": "https://github.com/Linxira-OS/linxira-kde-settings",
-      "lifecycle": "paused",
+      "lifecycle": "deleted",
       "name": "linxira-kde-settings",
       "owns": [
         "kde-plasma-defaults"
@@ -375,7 +417,7 @@
     },
     {
       "detail": "https://github.com/Linxira-OS/linxira-hypr-noctalia",
-      "lifecycle": "paused",
+      "lifecycle": "deleted",
       "name": "linxira-hypr-noctalia",
       "owns": [
         "hyprland-desktop-defaults"
@@ -383,7 +425,7 @@
     },
     {
       "detail": "https://github.com/Linxira-OS/linxira-niri-noctalia",
-      "lifecycle": "paused",
+      "lifecycle": "deleted",
       "name": "linxira-niri-noctalia",
       "owns": [
         "niri-desktop-defaults"
@@ -391,7 +433,7 @@
     },
     {
       "detail": "https://github.com/Linxira-OS/linxira-settings",
-      "lifecycle": "paused",
+      "lifecycle": "deleted",
       "name": "linxira-settings",
       "owns": [
         "system-settings-defaults"
@@ -399,7 +441,7 @@
     },
     {
       "detail": "https://github.com/Linxira-OS/linxira-wallpapers",
-      "lifecycle": "paused",
+      "lifecycle": "deleted",
       "name": "linxira-wallpapers",
       "owns": [
         "wallpaper-assets"
