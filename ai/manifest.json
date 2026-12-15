@@ -390,14 +390,6 @@
       ]
     },
     {
-      "detail": "https://github.com/Linxira-OS/linxira-mangowc-dms",
-      "lifecycle": "paused",
-      "name": "linxira-mangowc-dms",
-      "owns": [
-        "mangowc-desktop-defaults"
-      ]
-    },
-    {
       "detail": "https://github.com/Linxira-OS/linxira-settings",
       "lifecycle": "paused",
       "name": "linxira-settings",

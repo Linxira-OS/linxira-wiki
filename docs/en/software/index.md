@@ -111,50 +111,48 @@ Build and release repositories (`packages`, `linxira-packages`, `linxira-iso-dir
 
 ## Ownership and lifecycle
 
-The `owns` and `lifecycle` columns below come from `linxira-os/governance/repositories.yaml`. The `ai/manifest.json` in this package is generated from that file and is not maintained by hand.
+The `owner`, `owns` and `lifecycle` columns below come from `linxira-os/governance/repositories.yaml`. The `ai/manifest.json` in this package is generated from that file and is not maintained by hand.
 
-| Repository | owns | lifecycle |
-|---|---|---|
-| [`linxira-os`](https://github.com/Linxira-OS/linxira-os) | product-architecture、repository-governance、support-matrix、release-manifests | active |
-| [`linxira-iso-direct`](https://github.com/Linxira-OS/linxira-iso-direct) | live-profile、installer-configuration、target-manifests、iso-build | active |
-| [`packages`](https://github.com/Linxira-OS/packages) | pkgbuilds、package-ci、signed-repository-publication | active |
-| [`linxira-packages`](https://github.com/Linxira-OS/linxira-packages) | package-repository-hosting、repository-metadata | active |
-| [`linxira-keys`](https://github.com/Linxira-OS/linxira-keys) | signing-keys、keyring-distribution | active |
-| [`linxira-catalog`](https://github.com/Linxira-OS/linxira-catalog) | catalog-schema、applications、capabilities、presets、desktop-metadata | active |
-| [`linxira-components`](https://github.com/Linxira-OS/linxira-components) | transaction-planning、confirmation、privileged-apply、receipts | active |
-| [`linxira-package-center`](https://github.com/Linxira-OS/linxira-package-center) | package-center-ui、installed-state-presentation | active |
-| [`linxira-component-manager`](https://github.com/Linxira-OS/linxira-component-manager) | component-manager-ui、capability-state-presentation | active |
-| [`linxira-gaming-manager`](https://github.com/Linxira-OS/linxira-gaming-manager) | gaming-library、compatibility-launch、user-backup | active |
-| [`linxira-update`](https://github.com/Linxira-OS/linxira-update) | system-update、update-status、update-tray | active |
-| [`linxira-completion-agent`](https://github.com/Linxira-OS/linxira-completion-agent) | first-online-plan-presentation、completion-state、transaction-delegation | active |
-| [`linxira-hwd-detector`](https://github.com/Linxira-OS/linxira-hwd-detector) | read-only-hardware-detection、hardware-fact-contract | active |
-| [`linxira-hardware-driver-manager`](https://github.com/Linxira-OS/linxira-hardware-driver-manager) | driver-policy-ui、kernel-dkms-report、driver-plan | active |
-| [`linxira-kernel-manager`](https://github.com/Linxira-OS/linxira-kernel-manager) | kernel-policy-ui、boot-state-report、kernel-plan | active |
-| [`linxira-recovery-diagnostics`](https://github.com/Linxira-OS/linxira-recovery-diagnostics) | recovery-readiness、repair-plan、private-support-bundle | active |
-| [`linxira-crash-watch`](https://github.com/Linxira-OS/linxira-crash-watch) | crash-diagnosis、crash-window、debug-workspace | active |
-| [`linxira-welcome`](https://github.com/Linxira-OS/linxira-welcome) | welcome-status、lifecycle-guidance、fixed-tool-routing | active |
-| [`linxira-config-hub`](https://github.com/Linxira-OS/linxira-config-hub) | linxira-cli、diagnostics、runtime-adapters、source-adapters、ssh-network-plans | active |
-| [`linxira-shell`](https://github.com/Linxira-OS/linxira-shell) | shell-profiles、starship-themes、terminal-color-schemes | active |
-| [`linxira-artwork`](https://github.com/Linxira-OS/linxira-artwork) | brand-assets、terminal-artwork、visual-policy | active |
-| [`linxira-hooks`](https://github.com/Linxira-OS/linxira-hooks) | pacman-hooks、reboot-state | review-required |
-| [`linxira-wiki`](https://github.com/Linxira-OS/linxira-wiki) | user-documentation | active |
-| [`Linxira-OS.github.io`](https://github.com/Linxira-OS/Linxira-OS.github.io) | public-website、publication-endpoint | active |
-| [`linxira-wsl`](https://github.com/Linxira-OS/linxira-wsl) | wsl-distribution-image、wsl-rootfs-build | active |
-| [`linxira-hello`](https://github.com/Linxira-OS/linxira-hello) | — | deprecated |
-| [`linxira-iso`](https://github.com/Linxira-OS/linxira-iso) | — | deprecated |
-| [`extendai-lab-cli`](https://github.com/Linxira-OS/extendai-lab-cli) | extendai-cli | independent |
-| [`extendai-lab-Studio`](https://github.com/Linxira-OS/extendai-lab-Studio) | extendai-studio | independent |
-| [`linxira-pulse`](https://github.com/Linxira-OS/linxira-pulse) | ai-assistant | independent |
-| [`linxira-skills`](https://github.com/Linxira-OS/linxira-skills) | skill-platform | independent |
-| [`linxira-fish-config`](https://github.com/Linxira-OS/linxira-fish-config) | fish-shell-configuration | paused |
-| [`linxira-zsh-config`](https://github.com/Linxira-OS/linxira-zsh-config) | zsh-shell-configuration | paused |
-| [`linxira-gnome-settings`](https://github.com/Linxira-OS/linxira-gnome-settings) | gnome-desktop-defaults | paused |
-| [`linxira-kde-settings`](https://github.com/Linxira-OS/linxira-kde-settings) | kde-plasma-defaults | paused |
-| [`linxira-hypr-noctalia`](https://github.com/Linxira-OS/linxira-hypr-noctalia) | hyprland-desktop-defaults | paused |
-| [`linxira-niri-noctalia`](https://github.com/Linxira-OS/linxira-niri-noctalia) | niri-desktop-defaults | paused |
-| [`linxira-mangowc-dms`](https://github.com/Linxira-OS/linxira-mangowc-dms) | mangowc-desktop-defaults | paused |
-| [`linxira-settings`](https://github.com/Linxira-OS/linxira-settings) | system-settings-defaults | paused |
-| [`linxira-wallpapers`](https://github.com/Linxira-OS/linxira-wallpapers) | wallpaper-assets | paused |
+| Repository | owner | owns | lifecycle |
+|---|---|---|---|
+| [`linxira-os`](https://github.com/Linxira-OS/linxira-os) | Linxira-OS | product-architecture、repository-governance、support-matrix、release-manifests | active |
+| [`linxira-iso-direct`](https://github.com/Linxira-OS/linxira-iso-direct) | Linxira-OS | live-profile、installer-configuration、target-manifests、iso-build | active |
+| [`packages`](https://github.com/Linxira-OS/packages) | Linxira-OS | pkgbuilds、package-ci、signed-repository-publication | active |
+| [`linxira-packages`](https://github.com/Linxira-OS/linxira-packages) | Linxira-OS | package-repository-hosting、repository-metadata | active |
+| [`linxira-keys`](https://github.com/Linxira-OS/linxira-keys) | Linxira-OS | signing-keys、keyring-distribution | active |
+| [`linxira-catalog`](https://github.com/Linxira-OS/linxira-catalog) | Linxira-OS | catalog-schema、applications、capabilities、presets、desktop-metadata | active |
+| [`linxira-components`](https://github.com/Linxira-OS/linxira-components) | Linxira-OS | transaction-planning、confirmation、privileged-apply、receipts | active |
+| [`linxira-package-center`](https://github.com/Linxira-OS/linxira-package-center) | Linxira-OS | package-center-ui、installed-state-presentation | active |
+| [`linxira-component-manager`](https://github.com/Linxira-OS/linxira-component-manager) | Linxira-OS | component-manager-ui、capability-state-presentation | active |
+| [`linxira-gaming-manager`](https://github.com/Linxira-OS/linxira-gaming-manager) | Linxira-OS | gaming-library、compatibility-launch、user-backup | active |
+| [`linxira-update`](https://github.com/Linxira-OS/linxira-update) | Linxira-OS | system-update、update-status、update-tray | active |
+| [`linxira-completion-agent`](https://github.com/Linxira-OS/linxira-completion-agent) | Linxira-OS | first-online-plan-presentation、completion-state、transaction-delegation | active |
+| [`linxira-hwd-detector`](https://github.com/Linxira-OS/linxira-hwd-detector) | Linxira-OS | read-only-hardware-detection、hardware-fact-contract | active |
+| [`linxira-hardware-driver-manager`](https://github.com/Linxira-OS/linxira-hardware-driver-manager) | Linxira-OS | driver-policy-ui、kernel-dkms-report、driver-plan | active |
+| [`linxira-kernel-manager`](https://github.com/Linxira-OS/linxira-kernel-manager) | Linxira-OS | kernel-policy-ui、boot-state-report、kernel-plan | active |
+| [`linxira-recovery-diagnostics`](https://github.com/Linxira-OS/linxira-recovery-diagnostics) | Linxira-OS | recovery-readiness、repair-plan、private-support-bundle | active |
+| [`linxira-crash-watch`](https://github.com/Linxira-OS/linxira-crash-watch) | Linxira-OS | crash-diagnosis、crash-window、debug-workspace | active |
+| [`linxira-welcome`](https://github.com/Linxira-OS/linxira-welcome) | Linxira-OS | welcome-status、lifecycle-guidance、fixed-tool-routing | active |
+| [`linxira-config-hub`](https://github.com/Linxira-OS/linxira-config-hub) | Linxira-OS | linxira-cli、diagnostics、runtime-adapters、source-adapters、ssh-network-plans | active |
+| [`linxira-shell`](https://github.com/Linxira-OS/linxira-shell) | Linxira-OS | shell-profiles、starship-themes、terminal-color-schemes | active |
+| [`linxira-artwork`](https://github.com/Linxira-OS/linxira-artwork) | Linxira-OS | brand-assets、terminal-artwork、visual-policy | active |
+| [`linxira-plymouth-theme`](https://github.com/Linxira-OS/linxira-plymouth-theme) | Linxira-OS | plymouth-boot-theme | active |
+| [`linxira-hooks`](https://github.com/Linxira-OS/linxira-hooks) | Linxira-OS | pacman-hooks、reboot-state | review-required |
+| [`linxira-wiki`](https://github.com/Linxira-OS/linxira-wiki) | Linxira-OS | user-documentation | active |
+| [`Linxira-OS.github.io`](https://github.com/Linxira-OS/Linxira-OS.github.io) | Linxira-OS | public-website、publication-endpoint | active |
+| [`linxira-wsl`](https://github.com/Linxira-OS/linxira-wsl) | Linxira-OS | wsl-distribution-image、wsl-rootfs-build | active |
+| [`linxira-hello`](https://github.com/Linxira-OS/linxira-hello) | Linxira-OS (fallback) | — | deprecated |
+| [`linxira-iso`](https://github.com/Linxira-OS/linxira-iso) | Linxira-OS (fallback) | — | deprecated |
+| [`extendai-lab-cli`](https://github.com/BOHUYESHAN-APB/extendai-lab-cli) | BOHUYESHAN-APB | extendai-cli | deprecated |
+| [`extendai-lab-Studio`](https://github.com/BOHUYESHAN-APB/extendai-lab-Studio) | BOHUYESHAN-APB | extendai-studio | deprecated |
+| [`linxira-pulse`](https://github.com/BOHUYESHAN-APB/linxira-pulse) | BOHUYESHAN-APB | ai-assistant | deprecated |
+| [`linxira-skills`](https://github.com/Linxira-OS/linxira-skills) | Linxira-OS | skill-platform | independent |
+| [`linxira-bio-sdk`](https://github.com/Linxira-OS/linxira-bio-sdk) | Linxira-OS | bio-sdk | independent |
+| [`linxira-knowledge-base`](https://github.com/Linxira-OS/linxira-knowledge-base) | Linxira-OS | knowledge-base | independent |
+| [`linxira-zeta`](https://github.com/Linxira-OS/linxira-zeta) | Linxira-OS | zeta | independent |
+| [`TSP-sdk`](https://github.com/Linxira-OS/TSP-sdk) | Linxira-OS | tsp-sdk | independent |
+
+Deleted repositories are not listed here; the reasons are in the comments at the end of the registry.
 
 ### Reading lifecycle
 
@@ -162,7 +160,8 @@ The `owns` and `lifecycle` columns below come from `linxira-os/governance/reposi
 - **review-required** — the ownership is being re-checked. `linxira-hooks` is currently the only one.
 - **independent** — has its own cadence and does not follow the system release.
 - **paused** — archived and paused: the repository is read-only on GitHub, only to prevent accidental edits. Unarchive it to keep working; it can be reactivated at any time. Paused never means abandoned.
-- **deprecated** — superseded; do not use it in new work.
+- **deprecated** — superseded and taken over by Zeta; no longer maintained. Do not use it in new work.
+- **deleted** — terminal state: the repository is gone from GitHub, its content was merged into the iso skel/artwork, and it is not recreated.
 
 ### Who owns what
 

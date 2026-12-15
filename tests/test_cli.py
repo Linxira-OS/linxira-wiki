@@ -132,6 +132,31 @@ def test_generated_manifest_is_current():
     assert rendered == committed, "ai/manifest.json is stale; re-run scripts/generate-manifest.py"
 
 
+def test_repository_url_uses_registry_owner():
+    generator = load_generator()
+    assert (
+        generator.repository_url("extendai-lab-cli", "BOHUYESHAN-APB")
+        == "https://github.com/BOHUYESHAN-APB/extendai-lab-cli"
+    )
+    assert generator.repository_url("linxira-os", "Linxira-OS") == "https://github.com/Linxira-OS/linxira-os"
+    # 历史条目(deprecated/deleted)没有 owner, 回退组织账号
+    assert generator.repository_url("linxira-hello") == "https://github.com/Linxira-OS/linxira-hello"
+    assert generator.repository_url("linxira-wallpapers", None) == "https://github.com/Linxira-OS/linxira-wallpapers"
+
+    entries = generator.parse_repositories(
+        "repositories:\n"
+        "  - name: personal\n"
+        "    owner: Someone\n"
+        "    lifecycle: independent\n"
+        "    owns: [thing]\n"
+        "  - name: historical\n"
+        "    lifecycle: deleted\n"
+        "    owns: []\n"
+    )
+    assert entries[0]["owner"] == "Someone"
+    assert "owner" not in entries[1]
+
+
 def test_privilege_rules_match_topic_page():
     generator = load_generator()
     page = (REPOSITORY_ROOT / "ai" / "topics" / "privilege.md").read_text(encoding="utf-8")

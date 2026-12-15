@@ -55,7 +55,16 @@ _HEADING_RE = re.compile(r"^#\s+(?P<title>.+?)\s*$")
 _FRONTMATTER_RE = re.compile(r"\A---\r?\n(?P<body>.*?)\r?\n---", re.DOTALL)
 _MAPPING_RE = re.compile(r"^(?P<key>[A-Za-z][A-Za-z0-9_-]*)\s*:\s*(?P<value>.*?)\s*$")
 
-REPOSITORY_FIELDS = ("lifecycle", "owns", "upstream")
+REPOSITORY_FIELDS = ("owner", "lifecycle", "owns", "upstream")
+
+# 组织账号。registry 里 owner 缺失的只有 deprecated/deleted 历史条目,
+# 它们的仓库地址仍按组织账号回退, 以保持历史链接可用。
+DEFAULT_OWNER = "Linxira-OS"
+
+
+def repository_url(name: str, owner: str | None = None) -> str:
+    """按 owner 生成仓库主页 URL; owner 缺失时回退组织账号。"""
+    return f"https://github.com/{owner or DEFAULT_OWNER}/{name}"
 
 
 def fetch_repositories(url: str = REPOSITORIES_URL) -> str:
@@ -204,7 +213,7 @@ def build_manifest(repository_root: Path, workspace: Path, repositories: list[di
             "name": name,
             "lifecycle": repository["lifecycle"],
             "owns": repository["owns"],
-            "detail": pkgbuild.get("url") or f"https://github.com/Linxira-OS/{name}",
+            "detail": pkgbuild.get("url") or repository_url(name, repository.get("owner")),
         }
         if pkgbuild.get("pkgdesc"):
             entry["desc"] = pkgbuild["pkgdesc"]
