@@ -1,8 +1,8 @@
 # Editions and build strategy
 
-This page sets out Linxira's near-term build plan and the promises attached to
-it. The site announcement is
-[Near-term plan](https://linxira-os.github.io/en/blog/editions-and-build-strategy/).
+This page sets out Linxira's build strategy and the promises attached to it.
+The site announcement is
+[Build strategy and promises](https://linxira-os.github.io/en/blog/editions-and-build-strategy/).
 
 ## Positioning
 
@@ -12,24 +12,39 @@ signed repository, configuration entry points, update notifications, crash
 watch and welcome. Each base provides the kernel, hardware enablement and base
 userland.
 
-## Near-term plan
+## Product lines and promises
 
-- **Arch x86_64**: the current mainline. Rolling updates, a planned monthly ISO
-  snapshot; removing `linxira-*` returns you to vanilla Arch.
-- **Ubuntu interim validation**: start with 26.10 (kernel 7.3) as a validation
-  image, then 27.04 / 27.10 if needed, until the next LTS (28.04). These are
-  9-month validation builds, not long-term products.
+- **Arch x86_64**: the current mainline and the only committed product line.
+  Rolling updates, a planned monthly ISO snapshot; removing `linxira-*` returns
+  you to vanilla Arch.
+- **Ubuntu**: only a possible direction, not committed. There is no timeline,
+  and it may not happen in the next few years. There is currently no Ubuntu
+  image and no schedule; at most there is internal apt-backend / exit-semantics
+  proof-of-concept work, which is not a product promise. Only after Ubuntu
+  publishes a stable release whose kernel has entered 7.x will we evaluate
+  whether to build a long-term support edition on its LTS.
+- **Arch Linux ARM (planned)**: Linxira OS plans to maintain an ARM edition
+  based on Arch Linux ARM for devices with special chips. It is not released
+  yet and has no fixed date; planned after the x86 mainline stabilizes. Linxira
+  OS is not affiliated with or endorsed by the Arch Linux ARM project.
 - **NixOS**: not a product line. Zeta already has Nix builds; use upstream Nix
   in a container or VM. We do not need to maintain a NixOS configuration.
 
 | Line | Base | Role | Cadence | Exit | Status |
 |---|---|---|---|---|---|
-| Arch x86_64 | Arch Linux | Primary development machine; also inference | Rolling; planned monthly ISO snapshot | Remove `linxira-*`, return to vanilla Arch | Current mainline |
-| Ubuntu interim validation | 26.10 / 27.04 / 27.10 | Validate apt backend, desktop, drivers, ARM allowlist | Follows interims, 9 months | Reimage; layer removable | In validation |
-| Ubuntu LTS (future) | 26.04 LTS or 28.04 LTS | Inference, scientific computing, Chinese GPUs | LTS point releases + upstream security | Removable derivative, not a rolling exit | Pending |
+| Arch x86_64 | Arch Linux | Primary development machine; also inference | Rolling; planned monthly ISO snapshot | Remove `linxira-*`, return to vanilla Arch | Current mainline (only committed line) |
+| Ubuntu (possible direction) | TBD: only an Ubuntu LTS after a stable release with a 7.x kernel | Uncommitted; at most internal apt-backend / exit-semantics proof of concept | No schedule | Must stay removable if ever started | Uncommitted |
+| Arch Linux ARM (planned) | Arch Linux ARM | ARM edition for special-chip devices | No fixed date | If started, must stay removable | Planned (after x86 mainline stabilizes; no fixed date) |
 
-Validation images will be labelled **“validation build, not long-term support,
-EOL date”**, kept out of the support matrix and given no long-term promise.
+**Planned: Arch Linux ARM edition.** Linxira OS plans to maintain an ARM edition
+based on [Arch Linux ARM](https://archlinuxarm.org/) for devices with special
+chips. It is not released yet and has no fixed date; planned after the x86
+mainline stabilizes. Linxira OS is not affiliated with or endorsed by the
+Arch Linux ARM project. This is not a current product commitment and is not an
+official Arch Linux ARM edition.
+
+There is currently no Ubuntu image and no schedule; internal proof-of-concept
+work does not constitute a product promise.
 
 ## Product inclusion scope
 
@@ -43,19 +58,14 @@ Zeta follows the desktop only: the c-bin alone is on the order of 300 MiB instal
 suite in non-desktop images would inflate every release. Bio SDK is an
 independently distributed external product and is never part of a default image.
 
-## Ubuntu timeline
+## Ubuntu release cadence (external background)
 
-- 26.04 LTS: released 2026-04-23, standard security maintenance until 2031-05,
-  ESM until 2036.
-- 26.10: released 2026-10, 9 months of support, ends 2027-07.
-- 27.04 “Tenacious T-Rex”: 2027-04-22, still a 9-month interim.
-- 27.10: October 2027, interim.
-- Next LTS: 28.04 (April 2028).
-
-There is no LTS in 2027. For LTS + kernel 7.3, the decision point is
-**26.04.2 (2027-02-18)**: if HWE brings 7.3 and the hardware validation passes,
-move the long-term baseline to 26.04 LTS. Otherwise continue on 27.04, and
-migrate or retire 26.10 before its EOL in 2027-07.
+Ubuntu has a fixed cadence of LTS and interim releases, but that is external
+background only, not a Linxira schedule, and it implies no Ubuntu image plan.
+Whether and when to start an Ubuntu line is undecided, and it may not happen in
+the next few years. Only after Ubuntu publishes a stable release whose kernel
+has entered 7.x will we evaluate whether to build a long-term support edition
+on its LTS.
 
 ## China network and mirrors
 
@@ -83,20 +93,22 @@ migrate or retire 26.10 before its EOL in 2027-07.
   - Ubuntu: fixed-argv `apt-get` / `dpkg-query`.
 - **update / config-hub** select sources and update methods through edition
   adapters; the UI shares one status schema.
-- **ISO**: each edition maintains its own build scripts but shares the
-  selection/confirmation/receipt UX.
+- **ISO**: Arch maintains its build scripts; if an Ubuntu line is ever started,
+  it keeps its own build scripts but shares the selection/confirmation/receipt
+  UX.
 
 ## Boundaries
 
 1. Thin and removable: on Arch, removing every `linxira-*` package leaves a
-   working vanilla Arch. Ubuntu validation images keep the layer removable too.
+   working vanilla Arch. If an Ubuntu line is ever started, it keeps the layer
+   removable too.
 2. Common software only: no sponsor bloat, no strange system-level components.
 3. Conservative supply chain: AUR is off by default on Arch; unreviewed PPAs are
    off by default on Ubuntu; vendor debs are reviewed and republished in our
    signed repository; `curl | sh` is not recommended.
-4. No home-grown kernel: Arch uses the official latest kernel; Ubuntu uses HWE
-   or vendor kernels. No v3 / CachyOS-derived kernel until a complete automation
-   pipeline exists.
+4. No home-grown kernel: Arch uses the official latest kernel; if an Ubuntu
+   line is started, it uses HWE or vendor kernels. No v3 / CachyOS-derived
+   kernel until a complete automation pipeline exists.
 5. AI is optional: no agent auto-runs by default. Crash Watch performs
    zero-token triage; analysis starts only when the user clicks, stays local,
    read-only, and is never uploaded.
