@@ -17,9 +17,10 @@ Linxira 不是从零构建的发行版，而是**上游发行版之上的可移�
   Ubuntu 镜像，也没有排期；最多是内部 apt 后端/可退出性概念验证，不构成
   产品承诺。只有等 Ubuntu 发布正式版、内核进入 7.x 之后，才评估是否基于其
   LTS 做长期支持版。
-- **Arch Linux ARM（计划中）**：后续计划基于 Arch Linux ARM 维护 ARM 版本，
-  用于适配部分特殊芯片设备；目前尚未发布，也没有固定日期，计划在 x86 主线
-  稳定后推进。与 Arch Linux ARM 项目无隶属或背书关系。
+- **Arch Linux ARM（无限期耽搁）**：原计划基于 Arch Linux ARM 维护 ARM 版本，
+  用于适配部分特殊芯片设备；现无限期搁置，仅在 NVIDIA 发布下一代 DGX 且项目具备
+  相应预算后再重新评估。目前尚未发布，没有固定日期，也不是当前产品承诺。与
+  Arch Linux ARM 项目无隶属或背书关系。
 - **NixOS**：不作为产品线。Zeta 仓库已有 Nix 构建，容器/VM 里用上游 Nix
   即可；我们不需要维护 NixOS 配置。
 
@@ -27,13 +28,12 @@ Linxira 不是从零构建的发行版，而是**上游发行版之上的可移�
 |---|---|---|---|---|---|
 | Arch x86_64 | Arch Linux | 主力开发机，也可推理 | 滚动；计划月度 ISO 快照 | 卸掉 `linxira-*` 回到原生 Arch | 当前主线（唯一承诺） |
 | Ubuntu（可能方向） | 待定：仅考虑 Ubuntu 正式版内核进入 7.x 之后的 LTS | 未承诺；最多做内部 apt 后端/可退出性概念验证 | 无排期 | 若启动须保持层可移除 | 未承诺 |
-| Arch Linux ARM（计划中） | Arch Linux ARM | 面向特殊芯片设备的 ARM 版本 | 未定 | 若启动须保持层可移除 | 计划中（x86 主线稳定后推进，无固定日期） |
+| Arch Linux ARM（无限期耽搁） | Arch Linux ARM | 面向特殊芯片设备的 ARM 版本（已搁置） | 未定 | 若启动须保持层可移除 | 无限期耽搁（仅在 NVIDIA 发布下一代 DGX 且具备预算后重新评估） |
 
-**计划中：Arch Linux ARM 版本。** Linxira OS 后续计划基于
-[Arch Linux ARM](https://archlinuxarm.org/) 维护 ARM 版本，用于适配部分特殊芯片设备；
-目前尚未发布，也没有固定日期，计划在 x86 主线稳定后推进。Linxira OS 与
-Arch Linux ARM 项目无隶属或背书关系。这还不是当前产品承诺，也不是
-Arch Linux ARM 官方版本。
+**无限期耽搁：Arch Linux ARM 版本。** 原计划的 Arch Linux ARM 版本
+无限期搁置，仅在 NVIDIA 发布下一代 DGX 且项目具备相应预算后再重新评估。
+目前尚未发布，没有固定日期，也不是当前产品承诺。Linxira OS 与
+Arch Linux ARM 项目无隶属或背书关系，也不是 Arch Linux ARM 官方版本。
 
 目前没有 Ubuntu 镜像，也没有排期；内部概念验证不构成产品承诺。
 

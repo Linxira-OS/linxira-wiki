@@ -23,10 +23,12 @@ userland.
   proof-of-concept work, which is not a product promise. Only after Ubuntu
   publishes a stable release whose kernel has entered 7.x will we evaluate
   whether to build a long-term support edition on its LTS.
-- **Arch Linux ARM (planned)**: Linxira OS plans to maintain an ARM edition
-  based on Arch Linux ARM for devices with special chips. It is not released
-  yet and has no fixed date; planned after the x86 mainline stabilizes. Linxira
-  OS is not affiliated with or endorsed by the Arch Linux ARM project.
+- **Arch Linux ARM (indefinitely deferred)**: the previously planned ARM edition
+  based on Arch Linux ARM for devices with special chips is indefinitely
+  deferred. Linxira OS will revisit it only after NVIDIA ships its
+  next-generation DGX and the project has sufficient budget. It is not released,
+  has no fixed date, and is not a current product commitment. Linxira OS is not
+  affiliated with or endorsed by the Arch Linux ARM project.
 - **NixOS**: not a product line. Zeta already has Nix builds; use upstream Nix
   in a container or VM. We do not need to maintain a NixOS configuration.
 
@@ -34,14 +36,14 @@ userland.
 |---|---|---|---|---|---|
 | Arch x86_64 | Arch Linux | Primary development machine; also inference | Rolling; planned monthly ISO snapshot | Remove `linxira-*`, return to vanilla Arch | Current mainline (only committed line) |
 | Ubuntu (possible direction) | TBD: only an Ubuntu LTS after a stable release with a 7.x kernel | Uncommitted; at most internal apt-backend / exit-semantics proof of concept | No schedule | Must stay removable if ever started | Uncommitted |
-| Arch Linux ARM (planned) | Arch Linux ARM | ARM edition for special-chip devices | No fixed date | If started, must stay removable | Planned (after x86 mainline stabilizes; no fixed date) |
+| Arch Linux ARM (indefinitely deferred) | Arch Linux ARM | ARM edition for special-chip devices (shelved) | No schedule | If ever started, must stay removable | Indefinitely deferred (revisit only after NVIDIA ships its next-generation DGX and the project has sufficient budget) |
 
-**Planned: Arch Linux ARM edition.** Linxira OS plans to maintain an ARM edition
-based on [Arch Linux ARM](https://archlinuxarm.org/) for devices with special
-chips. It is not released yet and has no fixed date; planned after the x86
-mainline stabilizes. Linxira OS is not affiliated with or endorsed by the
-Arch Linux ARM project. This is not a current product commitment and is not an
-official Arch Linux ARM edition.
+**Indefinitely deferred: Arch Linux ARM edition.** The previously planned Arch
+Linux ARM edition is indefinitely deferred. Linxira OS will revisit it only
+after NVIDIA ships its next-generation DGX and the project has sufficient
+budget. It is not released, has no fixed date, and is not a current product
+commitment. Linxira OS is not affiliated with or endorsed by the Arch Linux ARM
+project; this is not an official Arch Linux ARM edition.
 
 There is currently no Ubuntu image and no schedule; internal proof-of-concept
 work does not constitute a product promise.
