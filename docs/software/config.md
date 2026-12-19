@@ -13,7 +13,8 @@
 **归它**：镜像源选择（Arch / npm / pip / AUR / Flatpak / Go）、网络诊断与 DNS、
 SSH 服务与密钥、UFW 防火墙、日志采集与上传、Timeshift 快捷配置、
 无头（服务器）模式切换、环境变量文件、GPU 状态、工作区守护的启用与状态、
-catalog 的只读查询、`tui` 数字菜单，以及给 agent 读的能力清单。
+catalog 的只读查询、`tui` 数字菜单、固定 agent 工作区（`system`）的创建与打开入口，
+以及给 agent 读的能力清单。
 
 **不归它**：
 
@@ -51,6 +52,9 @@ linxira-config timeshift status             # 快照后端状态
 sudo linxira-config timeshift enable        # 绑定系统盘并启用
 sudo linxira-config timeshift disable       # 停止自动快照
 linxira-config workspace-guard status       # 工作区守护状态
+linxira-config agent status                 # 两个固定 agent 工作区（system / debug）
+linxira-config agent open system            # 在 ~/Linxira/system 中启动 zetacode（用户显式触发）
+linxira-config agent open debug             # 转发到 linxira-crash open
 linxira-config help                         # 完整命令表
 ```
 
@@ -74,13 +78,14 @@ linxira-config logs collect                 # 收集诊断日志到 ~/linxira-lo
 
 `ssh harden` 会检查当前用户至少有一把可用的 `authorized_keys`，把 `10-linxira.conf` 改成 `PasswordAuthentication no` 与 `KbdInteractiveAuthentication no`，先运行 `sshd -t`，再 reload。没有可用密钥会拒绝；非交互脚本加 `--yes`。不要用 `99-linxira-hardening.conf`：OpenSSH 先读 drop-in 且同一项取第一个值，`10-linxira.conf` 的 `yes` 会让后面的 `no` 静默失效。
 
-`linxira-config help` 明确列出以下四条支持 `--json`，输出单行 JSON，结构化数据可直接给 agent 解析：
+`linxira-config help` 明确列出以下支持 `--json` 的入口，输出单行 JSON，结构化数据可直接给 agent 解析：
 
 ```bash
 linxira-config workspace-guard status --json
 linxira-config ssh status --json
 linxira-config net diag --json
 linxira-config mirror arch list --json
+linxira-config agent status --json
 ```
 
 其余命令的输出是给人看的指导文本，不承诺结构化；agent 只需知道它成功还是失败。
@@ -90,7 +95,10 @@ linxira-config mirror arch list --json
 - **不需要 root（只读）**：`status`、`info`、`capabilities`、`catalog …`、`runtime status`、
   `gpu info`、`net diag`、`net dns`（只看）、`mirror … list|speed`、`ssh status`、
   `timeshift status`、`workspace-guard status`、`env list|get`、`stack list|status`、
-  `logs collect`、`tui`、`help`。
+  `logs collect`、`tui`、`help`、`agent status`。
+- **按用户、显式触发**：`agent open system` / `agent open debug` 只创建/打开用户
+  home 下的工作区并启动 `zetacode`，不提权；它会启动 agent（可能消耗 token），
+  必须由用户主动执行。
 - **需要 root**：`ssh on|off|harden|password|port`、`security ufw on|off|allow`、
   `net dns set`、`timeshift enable|disable`、`workspace-guard enable|disable`、
   `env set|unset`、`headless on|off`，写 `/etc/pacman.d/mirrorlist` 的
@@ -107,8 +115,11 @@ linxira-config mirror arch list --json
 - `stack` 需要已安装 `linxira-component-manager`，否则直接报错；`linxira-config install`
   与 `workflow` 一律拒绝，并指向 Shelly 与快速配置系统软件。
 - `help` 只对 `workspace-guard status --json`、`ssh status --json`、`net diag --json`、
-  `mirror arch list --json` 承诺单行 JSON；`capabilities`、`env list|get`、`stack list`
-  也接受 `--json`，但不在那个清单里。其余输出是给人看的指导文本。
+  `mirror arch list --json` 与 `agent status --json` 承诺单行 JSON；`capabilities`、
+  `env list|get`、`stack list` 也接受 `--json`，但不在那个清单里。其余输出是给人看的指导文本。
+- `agent open system` 需要已安装 `zetacode`；缺少时会报错。`system` 工作区只保存文本
+  与会话，不代替事务、验证与回滚。`debug` 工作区属于 `linxira-crash-watch`，本命令只
+  报告路径或转发 `linxira-crash open`。
 - `headless on now` 会停止显示管理器并结束当前桌面会话，未保存的数据会丢失；切换前只在
   TTY 上要求确认，非交互场景没有额外保护。
 - `logs upload` 会把选定的日志文件送到 paste.rs / termbin / dpaste 这类公开粘贴服务，

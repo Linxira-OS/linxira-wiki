@@ -8,7 +8,7 @@ It is owned by the `linxira-config-hub` repository and is the only general-purpo
 
 ## Scope
 
-**It owns**: mirror selection (Arch / npm / pip / AUR / Flatpak / Go), network diagnostics and DNS, the SSH service and keys, the UFW firewall, diagnostic log collection and upload, Timeshift quick setup, the headless (server) mode switch, the environment-variable file, GPU status, enabling and reporting on the workspace guard, read-only catalog queries, the `tui` number menu, and the capability manifest agents read.
+**It owns**: mirror selection (Arch / npm / pip / AUR / Flatpak / Go), network diagnostics and DNS, the SSH service and keys, the UFW firewall, diagnostic log collection and upload, Timeshift quick setup, the headless (server) mode switch, the environment-variable file, GPU status, enabling and reporting on the workspace guard, read-only catalog queries, the `tui` number menu, creating and opening the fixed `system` agent workspace, and the capability manifest agents read.
 
 **It does not own**:
 
@@ -42,6 +42,9 @@ linxira-config timeshift status             # snapshot backend status
 sudo linxira-config timeshift enable        # bind the system disk and enable
 sudo linxira-config timeshift disable       # stop automatic snapshots
 linxira-config workspace-guard status       # workspace guard status
+linxira-config agent status                 # both fixed agent workspaces (system / debug)
+linxira-config agent open system            # start zetacode in ~/Linxira/system (explicit user action)
+linxira-config agent open debug             # delegate to linxira-crash open
 linxira-config help                         # full command table
 ```
 
@@ -63,20 +66,22 @@ linxira-config logs collect                 # collect diagnostics into ~/linxira
 
 `ssh harden` checks that the current user has at least one usable `authorized_keys` entry, rewrites `10-linxira.conf` to `PasswordAuthentication no` and `KbdInteractiveAuthentication no`, runs `sshd -t` first and only then reloads. With no usable key it refuses; non-interactive scripts add `--yes`. Do not use `99-linxira-hardening.conf`: OpenSSH reads drop-ins in order and takes the first value for a setting, so the `yes` in `10-linxira.conf` would make a later `no` fail silently.
 
-`linxira-config help` explicitly lists these four as accepting `--json`; each emits a single line of JSON that an agent can parse:
+`linxira-config help` explicitly lists these entries as accepting `--json`; each emits a single line of JSON that an agent can parse:
 
 ```bash
 linxira-config workspace-guard status --json
 linxira-config ssh status --json
 linxira-config net diag --json
 linxira-config mirror arch list --json
+linxira-config agent status --json
 ```
 
 Everything else prints guidance meant for humans and makes no structural promise; an agent only needs to know whether it succeeded.
 
 ## When root is required
 
-- **No root (read-only)**: `status`, `info`, `capabilities`, `catalog …`, `runtime status`, `gpu info`, `net diag`, `net dns` (show), `mirror … list|speed`, `ssh status`, `timeshift status`, `workspace-guard status`, `env list|get`, `stack list|status`, `logs collect`, `tui`, `help`.
+- **No root (read-only)**: `status`, `info`, `capabilities`, `catalog …`, `runtime status`, `gpu info`, `net diag`, `net dns` (show), `mirror … list|speed`, `ssh status`, `timeshift status`, `workspace-guard status`, `env list|get`, `stack list|status`, `logs collect`, `tui`, `help`, `agent status`.
+- **Per user, explicit trigger**: `agent open system` / `agent open debug` only create or open workspaces under the user's home and start `zetacode`; they never elevate privileges. They launch an agent (which may spend tokens) and must be run by the user deliberately.
 - **Root required**: `ssh on|off|harden|password|port`, `security ufw on|off|allow`, `net dns set`, `timeshift enable|disable`, `workspace-guard enable|disable`, `env set|unset`, `headless on|off`, plus `mirror arch auto|set|reset` (rewrites `/etc/pacman.d/mirrorlist` through `sudo tee`) and `mirror npm auto|set|reset` (writes the system-wide environment file). These refuse to run without root and tell you to use `sudo`.
 - **Per user**: `mirror pip|aur|flatpak|go auto|set|reset` only change the current user's pip, git, Flatpak or Go configuration.
 
@@ -86,7 +91,8 @@ By design, the agent does not start interactive commands that need root on the u
 
 - The mutating actions of `service`, `rdp`, `virt` and `power`, plus `security harden` and `net fix`, currently answer "waiting for the transaction backend". They are disabled until plan / verify / receipt / rollback exist; they are not a half-working feature.
 - `stack` requires `linxira-component-manager` to be installed and fails otherwise. `linxira-config install` and `workflow` are always refused and point at Shelly and Quick System Software Setup.
-- `help` promises single-line JSON only for `workspace-guard status --json`, `ssh status --json`, `net diag --json` and `mirror arch list --json`. `capabilities`, `env list|get` and `stack list` also accept `--json` but are not in that list; everything else prints human guidance.
+- `help` promises single-line JSON only for `workspace-guard status --json`, `ssh status --json`, `net diag --json`, `mirror arch list --json` and `agent status --json`. `capabilities`, `env list|get` and `stack list` also accept `--json` but are not in that list; everything else prints human guidance.
+- `agent open system` requires `zetacode` and fails clearly when it is missing. The `system` workspace stores text records and sessions only; it does not replace transactions, verification and rollback. The `debug` workspace belongs to `linxira-crash-watch`; this CLI only reports its path or delegates to `linxira-crash open`.
 - `headless on now` stops the display manager and terminates the current desktop session, losing unsaved data. It asks for confirmation only on a TTY; non-interactive use has no extra guard.
 - `logs upload` sends the chosen log file to a public paste service (paste.rs / termbin / dpaste); check the contents before uploading.
 - `ssh harden` refuses to run without a usable `authorized_keys` entry and only rewrites `10-linxira.conf`; it does not take over other drop-ins in `sshd_config`.
