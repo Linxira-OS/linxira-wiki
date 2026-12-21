@@ -130,5 +130,5 @@ linxira-config agent status --json
 
 ## 深入设计
 
-[配置中心](https://linxira-os.github.io/linxira-wiki/Linxira%20%E7%89%B9%E6%80%A7/config-hub/) ·
+[配置中心](https://linxira.github.io/linxira-wiki/Linxira%20%E7%89%B9%E6%80%A7/config-hub/) ·
 命令面、根权限边界与开发约定见 [`linxira-config-hub`](https://github.com/Linxira-OS/linxira-config-hub) 仓库的 `README.md` 与 `AGENTS.md`。

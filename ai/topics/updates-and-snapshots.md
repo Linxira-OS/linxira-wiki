@@ -10,7 +10,7 @@ privilege: user（enable/disable 与自动应用需 root，由工具内部提权
 
 ## 滚动仓库与两个安装位置
 
-- 仓库：`[linxira]` pacman 仓库（linxira-os.github.io/linxira-packages，签名 db+包），
+- 仓库：`[linxira]` pacman 仓库（linxira.github.io/linxira-packages，签名 db+包），
   与 Arch core/extra 一样默认启用。跟随链：源仓 VERSION 提交 → release.yml 建 tag
   Release → packages 仓 auto-bump 每日扫描出 PR → checks 绿自动 squash 合并 →
   构建签名 → 同步 Pages。

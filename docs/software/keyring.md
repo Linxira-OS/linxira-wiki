@@ -48,7 +48,7 @@ pacman 要验证 `[linxira]` 仓库的包与数据库，系统里必须先有一
 
 ```ini
 [linxira]
-Server = https://linxira-os.github.io/linxira-packages/$arch
+Server = https://linxira.github.io/linxira-packages/$arch
 SigLevel = Required DatabaseOptional
 ```
 

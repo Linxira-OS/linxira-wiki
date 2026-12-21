@@ -1,6 +1,6 @@
 # License & Legal
 
-This page answers two questions: what license covers this wiki and Linxira's code, and what risk you take on when you use that content and software. The official page at <https://linxira-os.github.io/en/legal/license/> is authoritative; this page is the wiki's explanation and entry point, and the official page wins where the two differ.
+This page answers two questions: what license covers this wiki and Linxira's code, and what risk you take on when you use that content and software. The official page at <https://linxira.github.io/en/legal/license/> is authoritative; this page is the wiki's explanation and entry point, and the official page wins where the two differ.
 
 ## This wiki's license
 
@@ -44,14 +44,14 @@ Repositories that modify upstream code (for example `linxira-update` and `linxir
 
 ## Brand assets
 
-Logos, wallpapers, icons and other brand assets are reserved Linxira property. They are **not** covered by the documentation's CC BY-SA 4.0 grant and are not offered under a general public license. Read the [brand assets policy](https://linxira-os.github.io/en/docs/brand-assets/) before redistributing, modifying or reusing them in another project.
+Logos, wallpapers, icons and other brand assets are reserved Linxira property. They are **not** covered by the documentation's CC BY-SA 4.0 grant and are not offered under a general public license. Read the [brand assets policy](https://linxira.github.io/en/docs/brand-assets/) before redistributing, modifying or reusing them in another project.
 
 ## Upstream and non-free components
 
 - **Upstream components keep their own licenses**: the base system, kernel, GNU tools, browsers and office suite remain licensed by their upstream projects. Shipping them together in one distribution does not put the whole system under a single license.
 - **The boundary of GPL copyleft**: running Linxira OS locally is not restricted by copyleft; building a derivative distribution is where upstream licenses apply; your own configuration and scripts are unaffected unless they include GPL code.
 - **Non-free components are optional**: proprietary firmware for some hardware, NVIDIA drivers, VS Code and Chrome are not free software. They are installed by user choice, and Linxira OS does not mandate non-free software. Their own terms take precedence over this page.
-- The full upstream component list, license texts and per-item notes live on the [official license page](https://linxira-os.github.io/en/legal/license/).
+- The full upstream component list, license texts and per-item notes live on the [official license page](https://linxira.github.io/en/legal/license/).
 
 ## Legal risk and disclaimer
 
@@ -76,15 +76,15 @@ The project's public usage rules, which are not a contract:
 - **No impersonation**: republishing or redistributing must not suggest official Linxira endorsement.
 - **Third-party terms apply**: once you install third-party or proprietary software (including AUR packages), its license and terms bind you, and this project does not vouch for it.
 - **No warranty**: software and documentation are provided "as is", without express or implied warranty.
-- The authoritative wording is on the [official legal page](https://linxira-os.github.io/en/legal/license/); this page adds no contractual obligation.
+- The authoritative wording is on the [official legal page](https://linxira.github.io/en/legal/license/); this page adds no contractual obligation.
 
 ## Further reading
 
-- [Official license page](https://linxira-os.github.io/en/legal/license/)
-- [Brand assets policy](https://linxira-os.github.io/en/docs/brand-assets/)
+- [Official license page](https://linxira.github.io/en/legal/license/)
+- [Brand assets policy](https://linxira.github.io/en/docs/brand-assets/)
 - [Security and contribution](security.md)
-- [Maintenance, trust and software security](https://linxira-os.github.io/en/docs/maintenance-security/)
-- [Contributing guide](https://linxira-os.github.io/en/docs/contributing/)
+- [Maintenance, trust and software security](https://linxira.github.io/en/docs/maintenance-security/)
+- [Contributing guide](https://linxira.github.io/en/docs/contributing/)
 - [Update assistant (`linxira-update`)](../software/update.md): the boundaries of pre-update snapshots
 - [Software index](../software/index.md)
 

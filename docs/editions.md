@@ -1,7 +1,7 @@
 # 多底座与构建策略
 
 本页说明 Linxira 的构建路线与承诺边界。站点公告见
-[构建路线与承诺](https://linxira-os.github.io/zh/blog/editions-and-build-strategy/)。
+[构建路线与承诺](https://linxira.github.io/zh/blog/editions-and-build-strategy/)。
 
 ## 定位
 

@@ -1,7 +1,7 @@
 # Linxira Wiki
 
 The official Linxira OS wiki, built with MkDocs (Material theme) and published
-at **https://linxira-os.github.io/linxira-wiki/**.
+at **https://linxira.github.io/linxira-wiki/**.
 
 The wiki is bilingual with one page tree and a language selector: the Chinese
 pages live at the `docs/` root, and each English counterpart sits at the same
@@ -75,14 +75,14 @@ mkdocs serve                      # http://localhost:8000
 ```
 
 The published site is deployed from this repository to
-https://linxira-os.github.io/linxira-wiki/.
+https://linxira.github.io/linxira-wiki/.
 
 ---
 
 ## 简体中文
 
 Linxira OS 官方 wiki，使用 MkDocs（Material 主题）构建，发布于
-**https://linxira-os.github.io/linxira-wiki/**。
+**https://linxira.github.io/linxira-wiki/**。
 
 本 wiki 只记录 Linxira OS 独有的内容 —— 安装器、Welcome、Shelly、Config Hub、
 软件目录、工作流与品牌系统 —— 并讨论每个项目的设计缘由：为什么存在、职责边界、
@@ -130,7 +130,7 @@ pip install -r requirements.txt   # mkdocs + mkdocs-material
 mkdocs serve                      # http://localhost:8000
 ```
 
-发布站点由本仓库部署到 https://linxira-os.github.io/linxira-wiki/。
+发布站点由本仓库部署到 https://linxira.github.io/linxira-wiki/。
 
 ## License
 

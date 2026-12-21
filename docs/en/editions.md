@@ -2,7 +2,7 @@
 
 This page sets out Linxira's build strategy and the promises attached to it.
 The site announcement is
-[Build strategy and promises](https://linxira-os.github.io/en/blog/editions-and-build-strategy/).
+[Build strategy and promises](https://linxira.github.io/en/blog/editions-and-build-strategy/).
 
 ## Positioning
 

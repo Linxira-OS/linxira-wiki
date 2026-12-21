@@ -1,6 +1,6 @@
 # 安全与贡献
 
-本页说明 Linxira 的签名信任链、安全更新能覆盖到哪里、发现问题后如何私密报告，以及代码、文档、翻译和技能是怎么合进项目的。官方安全中心 <https://linxira-os.github.io/zh/security/> 是权威版本，本页是 Wiki 内的入口与解释。
+本页说明 Linxira 的签名信任链、安全更新能覆盖到哪里、发现问题后如何私密报告，以及代码、文档、翻译和技能是怎么合进项目的。官方安全中心 <https://linxira.github.io/zh/security/> 是权威版本，本页是 Wiki 内的入口与解释。
 
 ## 安全模型
 
@@ -61,9 +61,9 @@
 
 ## 延伸阅读
 
-- [官方安全中心](https://linxira-os.github.io/zh/security/)
-- [贡献指南](https://linxira-os.github.io/zh/docs/contributing/)
-- [维护、信任与软件安全](https://linxira-os.github.io/zh/docs/maintenance-security/)
+- [官方安全中心](https://linxira.github.io/zh/security/)
+- [贡献指南](https://linxira.github.io/zh/docs/contributing/)
+- [维护、信任与软件安全](https://linxira.github.io/zh/docs/maintenance-security/)
 - [许可与法律](license.md)
 - [更新助手（linxira-update）](../software/update.md)：更新与快照的实际行为
 

@@ -8,9 +8,9 @@ Three sites, three different jobs — don't mix them up:
 
 | Site | For | Shape |
 |---|---|---|
-| [Docs](https://linxira-os.github.io/en/docs/) | People who just installed the system | Short, task-oriented: installation, quick start, FAQ |
+| [Docs](https://linxira.github.io/en/docs/) | People who just installed the system | Short, task-oriented: installation, quick start, FAQ |
 | **This site (Wiki)** | Long-term users and contributors | Long, reference-oriented: project overview, architecture, responsibility boundaries, permission model |
-| [Blog](https://linxira-os.github.io/en/blog/) | People following what we are building | Narrative: release notes, benchmark reports, design trade-offs |
+| [Blog](https://linxira.github.io/en/blog/) | People following what we are building | Narrative: release notes, benchmark reports, design trade-offs |
 
 "How do I install it and get it running?" → docs site. "Why is it designed this way, and which component owns what?" → this site. "What happened recently?" → blog.
 
@@ -46,4 +46,4 @@ Linxira OS is an independent project. It is not affiliated with, or endorsed by,
 
 !!! warning "This site is under construction"
     This wiki is not finished: the project overview and architecture sections are usable, while the operations manual, failure handling and permission-model chapters are still being completed.
-    If you need "how do I install it and get it running", see the [docs site](https://linxira-os.github.io/en/docs/).
+    If you need "how do I install it and get it running", see the [docs site](https://linxira.github.io/en/docs/).

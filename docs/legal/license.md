@@ -1,6 +1,6 @@
 # 许可与法律
 
-本页回答两件事：这份 Wiki、Linxira 的代码分别按什么许可发布，以及使用这些内容与软件时你需要自己承担哪些风险。官网法律页 <https://linxira-os.github.io/zh/legal/license/> 是权威版本；本页只是 Wiki 内的解释与入口，两者不一致时以官网为准。
+本页回答两件事：这份 Wiki、Linxira 的代码分别按什么许可发布，以及使用这些内容与软件时你需要自己承担哪些风险。官网法律页 <https://linxira.github.io/zh/legal/license/> 是权威版本；本页只是 Wiki 内的解释与入口，两者不一致时以官网为准。
 
 ## 本 Wiki 的许可
 
@@ -44,14 +44,14 @@ Wiki 里同时存在两种内容，许可不同：
 
 ## 品牌资产
 
-Logo、壁纸、图标等品牌资产属于 Linxira 保留权利的资产，**不随文档的 CC BY-SA 4.0 授权**，也不按通用公共许可发布。二次分发、修改或在其他项目中使用前，先读[品牌资产政策](https://linxira-os.github.io/zh/docs/brand-assets/)。
+Logo、壁纸、图标等品牌资产属于 Linxira 保留权利的资产，**不随文档的 CC BY-SA 4.0 授权**，也不按通用公共许可发布。二次分发、修改或在其他项目中使用前，先读[品牌资产政策](https://linxira.github.io/zh/docs/brand-assets/)。
 
 ## 上游组件与非自由组件
 
 - **上游组件各自持证**：基础系统、内核、GNU 工具、浏览器、办公套件等仍由各自的上游项目授权。把它们一起装进一个发行版，不意味着整台系统变成单一许可。
 - **GPL copyleft 的边界**：本地运行 Linxira OS 不受 copyleft 限制；基于它制作衍生发行版时才需要遵守相应上游许可；你自己的配置和脚本不受影响，除非其中包含 GPL 代码。
 - **非自由组件是可选项**：部分硬件的专有固件、NVIDIA 驱动、VS Code、Chrome 等并非自由软件，由用户自行选择安装，Linxira OS 不强制使用。它们各自的许可条款优先于本文。
-- 完整的上游组件清单、许可文本与逐项说明，见[官方许可页](https://linxira-os.github.io/zh/legal/license/)。
+- 完整的上游组件清单、许可文本与逐项说明，见[官方许可页](https://linxira.github.io/zh/legal/license/)。
 
 ## 法律风险与免责
 
@@ -76,15 +76,15 @@ Logo、壁纸、图标等品牌资产属于 Linxira 保留权利的资产，**�
 - **不冒充官方**：转载或二次分发时不得暗示获得 Linxira 官方认可。
 - **第三方条款优先**：一旦你安装第三方或专有软件（含 AUR 包），它们的许可与条款即对你生效，本项目不为它们背书。
 - **无担保**：软件与文档均按「原样」提供，不附带任何明示或暗示的担保。
-- 条款的权威表述见[官方法律页](https://linxira-os.github.io/zh/legal/license/)；本页不新增任何合同义务。
+- 条款的权威表述见[官方法律页](https://linxira.github.io/zh/legal/license/)；本页不新增任何合同义务。
 
 ## 延伸阅读
 
-- [官方许可页](https://linxira-os.github.io/zh/legal/license/)
-- [品牌资产政策](https://linxira-os.github.io/zh/docs/brand-assets/)
+- [官方许可页](https://linxira.github.io/zh/legal/license/)
+- [品牌资产政策](https://linxira.github.io/zh/docs/brand-assets/)
 - [安全与贡献](security.md)
-- [维护、信任与软件安全](https://linxira-os.github.io/zh/docs/maintenance-security/)
-- [贡献指南](https://linxira-os.github.io/zh/docs/contributing/)
+- [维护、信任与软件安全](https://linxira.github.io/zh/docs/maintenance-security/)
+- [贡献指南](https://linxira.github.io/zh/docs/contributing/)
 - [更新助手（linxira-update）](../software/update.md)：更新前快照的行为边界
 - [软件索引](../software/index.md)
 

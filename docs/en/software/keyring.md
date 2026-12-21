@@ -56,7 +56,7 @@ WSL image's package list also contains `linxira-keyring`). Then enable the repos
 
 ```ini
 [linxira]
-Server = https://linxira-os.github.io/linxira-packages/$arch
+Server = https://linxira.github.io/linxira-packages/$arch
 SigLevel = Required DatabaseOptional
 ```
 

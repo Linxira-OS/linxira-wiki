@@ -40,7 +40,7 @@ python -m pytest -q tests/ -k "generated_manifest or privilege_rules"   # CI ci.
 - 打包:PKGBUILD 在 `packages/packages/linxira-wiki/PKGBUILD`(git source、`_commit` 固定;
   装 `cli/linxira-wiki` 到 `/usr/bin`,`ai/`+`docs/`+`mkdocs.yml` 到 `/usr/share/linxira/wiki`)。
 - 站点发布:`.github/workflows/pages.yml`(push `master`)→ `mkdocs build --strict` → GitHub Pages
-  `https://linxira-os.github.io/linxira-wiki/`。
+  `https://linxira.github.io/linxira-wiki/`。
 
 ## 禁区
 - **不要手改 `ai/manifest.json`** —— 它是生成物。正确流程:改数据源(如 `linxira-os/governance/repositories.yaml`)

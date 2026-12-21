@@ -82,5 +82,5 @@ linxira-components-guard restore <id> --target ~/ws-restored
 
 ## 深入设计
 
-[Direct Arch 架构](https://linxira-os.github.io/linxira-wiki/Linxira%20%E7%89%B9%E6%80%A7/architecture/) ·
+[Direct Arch 架构](https://linxira.github.io/linxira-wiki/Linxira%20%E7%89%B9%E6%80%A7/architecture/) ·
 事务设计与信任边界见 [`linxira-components`](https://github.com/Linxira-OS/linxira-components) 仓库的 [`docs/TRANSACTION_BACKEND.md`](https://github.com/Linxira-OS/linxira-components/blob/main/docs/TRANSACTION_BACKEND.md)。

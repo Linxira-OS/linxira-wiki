@@ -2,7 +2,7 @@
 
 Linxira OS 是直接基于 Arch Linux 构建的 KDE Plasma 个人科学工作站发行版，面向桌面超算、科学计算、AI、工程、生物信息和容器开发。
 
-[English edition](https://linxira-os.github.io/linxira-wiki/en/) · [软件索引](software/index.md)
+[English edition](https://linxira.github.io/linxira-wiki/en/) · [软件索引](software/index.md)
 
 ## 本站与另外两个站的分工
 
@@ -10,9 +10,9 @@ Linxira OS 是直接基于 Arch Linux 构建的 KDE Plasma 个人科学工作站
 
 | 站点 | 面向 | 内容量级 |
 |---|---|---|
-| [文档站](https://linxira-os.github.io/zh/docs/) | 刚装完系统的人 | 短、任务导向：安装、快速开始、常见问题 |
+| [文档站](https://linxira.github.io/zh/docs/) | 刚装完系统的人 | 短、任务导向：安装、快速开始、常见问题 |
 | **本站（Wiki）** | 长期使用者与贡献者 | 长、参考导向：项目总览、架构、职责边界、权限模型 |
-| [博客](https://linxira-os.github.io/zh/blog/) | 关注我们在做什么的人 | 叙述性：发布记、实测报告、设计取舍 |
+| [博客](https://linxira.github.io/zh/blog/) | 关注我们在做什么的人 | 叙述性：发布记、实测报告、设计取舍 |
 
 需要「怎么装、怎么跑起来」→ 文档站；需要「为什么这样设计、哪个组件负责什么」→ 本站；需要「最近发生了什么」→ 博客。
 
@@ -40,4 +40,4 @@ Linxira OS 是独立项目，与 Arch Linux 无隶属关系，也未获得 Arch 
 
 !!! warning "本站建设中"
     这份 Wiki 尚未写完：项目总览与架构部分可用，运维手册、故障处置、权限模型等章节仍在补齐。
-    需要「怎么装、怎么跑起来」请看[文档站](https://linxira-os.github.io/zh/docs/)。
+    需要「怎么装、怎么跑起来」请看[文档站](https://linxira.github.io/zh/docs/)。

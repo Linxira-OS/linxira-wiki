@@ -1,6 +1,6 @@
 # Security & Contribution
 
-This page covers Linxira's signing trust chain, how far security updates actually reach, how to report a problem privately, and how code, documentation, translations and skills get merged. The official security centre at <https://linxira-os.github.io/en/security/> is authoritative; this page is the wiki's entry point and explanation.
+This page covers Linxira's signing trust chain, how far security updates actually reach, how to report a problem privately, and how code, documentation, translations and skills get merged. The official security centre at <https://linxira.github.io/en/security/> is authoritative; this page is the wiki's entry point and explanation.
 
 ## Security model
 
@@ -61,9 +61,9 @@ Do **not** post exploit details in public issues, discussions or social media. T
 
 ## Further reading
 
-- [Official security centre](https://linxira-os.github.io/en/security/)
-- [Contributing guide](https://linxira-os.github.io/en/docs/contributing/)
-- [Maintenance, trust and software security](https://linxira-os.github.io/en/docs/maintenance-security/)
+- [Official security centre](https://linxira.github.io/en/security/)
+- [Contributing guide](https://linxira.github.io/en/docs/contributing/)
+- [Maintenance, trust and software security](https://linxira.github.io/en/docs/maintenance-security/)
 - [License & Legal](license.md)
 - [Update assistant (`linxira-update`)](../software/update.md): how updates and snapshots actually behave
 
