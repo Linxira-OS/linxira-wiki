@@ -53,7 +53,7 @@ surface does not mean changing state.
 | Desktop ISO (Plasma / COSMIC) | **Bundled** as `linxira-zeta` suite: meta package + `linxira-zeta-c-bin` + `linxira-zeta-ide` |
 | Headless ISO (full) | Not bundled |
 | Headless ISO (minimal Arch) | Not bundled |
-| WSL | Not bundled; use npm `@linxiraos/zeta` when needed |
+| WSL | Not bundled; use npm `@linxiraos/zeta` when needed (Node.js, npm and Bun are preinstalled) |
 
 `linxira-zeta` is a dependency-only meta package with no payload. `linxira-zeta-c-bin`
 provides `zetacode`, and `linxira-zeta-ide` provides `zetaide`. The c-bin alone is on
@@ -75,9 +75,12 @@ package:
 | Desktop shell | `zeta-desktop` | Electron tray app embedding the web UI build and the compiled runtime; target machines need neither Bun nor Node |
 
 The released CLI installs from the npm package `@linxiraos/zeta`
-(`npm i -g @linxiraos/zeta`, or `bun add -g @linxiraos/zeta`); the machine needs Node 20+
-or Bun. The exact install steps, the complete command reference and configuration options
-are in the runtime docs linked below — this page does not copy them.
+(`npm i -g @linxiraos/zeta`, or `bun add -g @linxiraos/zeta`). That package
+currently requires Bun >= 1.4.4; `@linxiraos/ide` (used by `zetaide`) requires
+Node.js >= 18. Linxira OS standard installs and WSL preinstall Node.js, npm and
+Bun; other systems need to provide the matching runtime. The exact install
+steps, the complete command reference and configuration options are in the
+runtime docs linked below — this page does not copy them.
 
 The interface language is per install. The CLI ships complete Simplified Chinese and
 English catalogues and resolves the active language from `language` in

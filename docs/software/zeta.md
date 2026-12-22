@@ -44,7 +44,7 @@ Zeta 是构建在 OMP 运行时之上的 Bun 原生编码 agent 发行版。它�
 | 桌面版 ISO（Plasma / COSMIC） | **预装** `linxira-zeta` 全家桶：元包 + `linxira-zeta-c-bin` + `linxira-zeta-ide` |
 | 无桌面 ISO（完整） | 不预装 |
 | 无桌面 ISO（纯 Arch 最小） | 不预装 |
-| WSL | 不预装；终端场景按需使用 npm `@linxiraos/zeta` |
+| WSL | 不预装；终端场景按需使用 npm `@linxiraos/zeta`（Node.js/npm/Bun 已预装） |
 
 `linxira-zeta` 本身是依赖型元包，不携带文件；`linxira-zeta-c-bin` 提供
 `zetacode`，`linxira-zeta-ide` 提供 `zetaide`。仅 c-bin 的安装体积就在
@@ -64,7 +64,9 @@ Zeta 是构建在 OMP 运行时之上的 Bun 原生编码 agent 发行版。它�
 | 桌面外壳 | `zeta-desktop` | Electron 托盘应用，内嵌 Web UI 构建与编译后的运行时；目标机器无需 Bun 或 Node |
 
 已发布的 CLI 通过 npm 包 `@linxiraos/zeta` 安装（`npm i -g @linxiraos/zeta`，或
-`bun add -g @linxiraos/zeta`），机器上需有 Node 20+ 或 Bun。具体的安装步骤、完整
+`bun add -g @linxiraos/zeta`）。该包当前要求 Bun >= 1.4.4；`zetaide` 使用的
+`@linxiraos/ide` 要求 Node.js >= 18。Linxira OS 标准基线与 WSL 已同时预装
+Node.js、npm 与 Bun，其他系统需要自行提供相应运行时。具体的安装步骤、完整
 命令参考与配置项见下方运行时文档，本页不复制。
 
 界面语言随安装选择：CLI 提供简体中文与英文两套完整目录，依次按

@@ -33,7 +33,7 @@ Windows 侧的原生答案。linxira-wsl 把 Linxira 的工具链以 rootfs 发�
 | 软件栈 | 装机时选择 / component-manager | `linxira-component-manager` 或 `linxira-config stack`（同一条链） |
 | 工作区守护 | 定时器每 30 分钟 | 不默认启用（见下） |
 | 网络管理 | NetworkManager | Windows 侧管理，镜像刻意不装 NetworkManager |
-| Zeta | 仅桌面版预装 `linxira-zeta` 全家桶；服务器/最小不装 | **不预装**；需要时用 npm 版 `@linxiraos/zeta`，先装 `nodejs`/`npm` |
+| Zeta | 仅桌面版预装 `linxira-zeta` 全家桶；服务器/最小不装 | **不预装**；需要时用 npm 版 `@linxiraos/zeta`（Node.js/npm/Bun 已预装） |
 | Bio SDK | 不预装 | **不预装**；按上游 Bioconda / PyPI / GitHub 说明自行安装 |
 
 **工作区守护在 WSL 里的语义变化**：WSL 虚拟机在没有进程运行时会被 Windows
@@ -54,23 +54,22 @@ wsl --unregister linxira
 `default=root`、`hostname=linxira`），`[linxira]` 仓库与 ISO 装机同款验签配置，
 `linxira-update` 开箱可用。
 
-镜像不自带 Node；需要 Zeta 的终端版本时：
+镜像预装 Node.js、npm 与 Bun；需要 Zeta 的终端版本时可直接使用 npm 分发（`@linxiraos/zeta` 需要 Bun）：
 
 ```bash
-sudo pacman -S nodejs npm
 npm i -g @linxiraos/zeta
 ```
 
 ## 内容物
 
-完整清单见仓库内 `wsl-packages.x86_64`，当前 **37 个显式条目**（解析依赖后
+完整清单见仓库内 `wsl-packages.x86_64`，当前 **40 个显式条目**（解析依赖后
 三百余个包；安装与压缩体积以构建脚本结尾打印的 `du -sh` 为准）。分三类：
 
-- **基础与常用 CLI**：`base`、`curl`、`ca-certificates`（显式声明，构建会断言
+- **基础、常用 CLI 与 AI 运行时**：`base`、`curl`、`ca-certificates`（显式声明，构建会断言
   根证书库存在且证书数量正常）、`git`、`wget`、`nano`、`less`、`man-db`、
   `man-pages`、`bash-completion`、`unzip`、`zip`、`which`、`rsync`、`dnsutils`、
   `jq`、`fastfetch`、`openssh`、`sudo`、`btrfs-progs`、`archlinux-keyring`、
-  `linxira-keyring`。
+  `linxira-keyring`、`nodejs`、`npm`、`bun`。
 - **一方工具链与品牌资产**：`linxira-components`、`linxira-component-manager`、
   `linxira-config`（Config Hub）、`linxira-recovery-diagnostics`、
   `linxira-update`、`linxira-wiki`、`linxira-catalog`、
@@ -78,7 +77,7 @@ npm i -g @linxiraos/zeta
   `linxira-gaming-manager`、`linxira-hardware-driver-manager`、
   `linxira-package-center`、`linxira-welcome`、`linxira-artwork`。
 - **刻意不含**：内核、固件、引导；NetworkManager；Zeta 全家桶
-  （`linxira-zeta*`）；Bio SDK（`linxira-bio-sdk*`）；Node 运行时；任何桌面会话。
+  （`linxira-zeta*`）；Bio SDK（`linxira-bio-sdk*`）；任何桌面会话。
   这两类产品都是**显式排除**，不是“还没装”，否则 WSL release 会被桌面套件体积拖大。
 
 `linxira-update` 依赖 Qt6（`python-pyqt6`、`qt6-svg`），在 Win11 + WSLg 下可以

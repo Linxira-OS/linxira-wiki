@@ -1,6 +1,6 @@
 # 预装工具
 
-Linxira OS 的基础系统保持紧凑，完整安装不依赖网络。大型科研、AI 和开发环境通过安装器可选配置或首次启动后的 Config Hub 安装。
+Linxira OS 的基础系统保持紧凑，完整安装不依赖网络。Node.js、npm 与 Bun 运行时随标准基线预装；大型科研、AI 和开发环境通过安装器可选配置或首次启动后的 Config Hub 安装。
 
 ## 基础桌面
 
@@ -20,6 +20,7 @@ Linxira OS 的基础系统保持紧凑，完整安装不依赖网络。大型科
 - NetworkManager、PipeWire、Bluetooth 和电源配置
 - Btrfs、Timeshift、grub-btrfs 和基础恢复组件
 - Fastfetch 与 `linxira-config`
+- Node.js、npm 与 Bun 运行时（AI 工具与 npm 生态基线）
 
 ## 默认不启用
 
