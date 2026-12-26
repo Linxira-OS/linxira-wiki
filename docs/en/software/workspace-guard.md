@@ -14,7 +14,7 @@ This is a cross-project mechanism spanning four repositories:
 |---|---|---|
 | Executing snapshots and restores | [`linxira-components`](components.md) | `linxira-components-guard` snapshot / restore, and the snapshot timer |
 | Store directory, registration, enabling | [`linxira-config`](config.md) | `linxira-config workspace-guard enable` |
-| Writing the same-disk configuration at install time | [`linxira-iso-direct`](https://github.com/Linxira-OS/linxira-iso-direct) | the `shellprocess@linxira-workspace-guard` install script |
+| Writing the same-disk configuration at install time | [`linxira-iso-direct`](https://github.com/Linxira/linxira-iso-direct) | the `shellprocess@linxira-workspace-guard` install script |
 | Documentation | this wiki | this page and `ai/topics/workspace-guard.md` |
 
 **It does not own**: backing up the system itself (that is timeshift's job), backing up the whole home directory, incremental sync or real-time monitoring. It does one thing: "keep full snapshots of registered workspaces under a policy".
@@ -102,4 +102,4 @@ The guard store lives on the system disk; it creates no separate partition and w
 
 ## Deeper design
 
-Retention policy and snapshot directory layout belong to [`linxira-components`](https://github.com/Linxira-OS/linxira-components); the privilege layering is written in [`AGENTS.md`](https://github.com/Linxira-OS/linxira-components/blob/main/AGENTS.md). For a machine-readable summary run `linxira-wiki show workspace-guard`.
+Retention policy and snapshot directory layout belong to [`linxira-components`](https://github.com/Linxira/linxira-components); the privilege layering is written in [`AGENTS.md`](https://github.com/Linxira/linxira-components/blob/main/AGENTS.md). For a machine-readable summary run `linxira-wiki show workspace-guard`.

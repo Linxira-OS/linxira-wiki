@@ -43,7 +43,7 @@
 
 请**不要**在公开 Issue、讨论区或社交平台张贴漏洞细节。正确路径是：
 
-1. 打开受影响组件所在的仓库，例如 <https://github.com/Linxira-OS>，进入 **Security** 标签。
+1. 打开受影响组件所在的仓库，例如 <https://github.com/Linxira>，进入 **Security** 标签。
 2. 选择 **Report a vulnerability**，通过 GitHub Security Advisory 私密提交；内容仅仓库维护者可见。
 3. 报告里写清：受影响的组件与版本、影响范围（能否提权、能否远程触发、影响哪些数据）、最小复现步骤，以及如果你有修复思路，附上建议的修复方向。
 4. 在修复发布前保持私密；维护者会与你协调公开披露的时间。

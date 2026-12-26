@@ -21,7 +21,7 @@ from pathlib import Path
 from typing import Any
 
 REPOSITORIES_URL = (
-    "https://raw.githubusercontent.com/Linxira-OS/linxira-os/master/governance/repositories.yaml"
+    "https://raw.githubusercontent.com/Linxira/linxira-os/master/governance/repositories.yaml"
 )
 
 # 对 AI 的行为约定。来源是 ai/topics/privilege.md 的「行为约定」一节,
@@ -59,7 +59,7 @@ REPOSITORY_FIELDS = ("owner", "lifecycle", "owns", "upstream")
 
 # 组织账号。registry 里 owner 缺失的只有 deprecated/deleted 历史条目,
 # 它们的仓库地址仍按组织账号回退, 以保持历史链接可用。
-DEFAULT_OWNER = "Linxira-OS"
+DEFAULT_OWNER = "Linxira"
 
 
 def repository_url(name: str, owner: str | None = None) -> str:

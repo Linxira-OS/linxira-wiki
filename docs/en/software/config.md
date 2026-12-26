@@ -14,7 +14,7 @@ It is owned by the `linxira-config-hub` repository and is the only general-purpo
 
 - **Installing software.** Software installation, groups and components are planned by [`linxira-components`](components.md). The CLI's `install` / `workflow` entries refuse outright and point to the right owner.
 - **System recovery.** When you need an evidence bundle, use [`linxira-recovery-diagnostics`](recovery.md).
-- **Catalog content.** Applications, components and bundles belong to [`linxira-catalog`](https://github.com/Linxira-OS/linxira-catalog); the CLI queries by catalog ID and never expands or applies a record.
+- **Catalog content.** Applications, components and bundles belong to [`linxira-catalog`](https://github.com/Linxira/linxira-catalog); the CLI queries by catalog ID and never expands or applies a record.
 - **Install logic.** `stack` is only a forwarding bridge to `linxira-component-manager`; plan → confirm → apply still happens in [`linxira-components`](components.md).
 - **Write operations whose transaction backend is not ready.** The mutating actions of `service`, `rdp`, `virt` and `power`, plus `security harden` and `net fix`, say "waiting for the transaction backend" explicitly instead of offering a half-finished implementation.
 
@@ -100,4 +100,4 @@ By design, the agent does not start interactive commands that need root on the u
 
 ## Deeper design
 
-[Config Hub](../features/config-hub.md) · the command surface, root boundaries and development rules are in the [`linxira-config-hub`](https://github.com/Linxira-OS/linxira-config-hub) repository's `README.md` and `AGENTS.md`.
+[Config Hub](../features/config-hub.md) · the command surface, root boundaries and development rules are in the [`linxira-config-hub`](https://github.com/Linxira/linxira-config-hub) repository's `README.md` and `AGENTS.md`.

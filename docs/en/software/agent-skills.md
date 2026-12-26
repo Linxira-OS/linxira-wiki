@@ -123,6 +123,6 @@ A workspace materialises only the single skill its own subsystem needs. Since cr
 
 ## Further design
 
-- Installer and layout: `docs/INSTALLATION_ARCHITECTURE.md` and `docs/SKILL_LOADING_POLICY.md` in the [`linxira-skills`](https://github.com/Linxira-OS/linxira-skills) repository.
+- Installer and layout: `docs/INSTALLATION_ARCHITECTURE.md` and `docs/SKILL_LOADING_POLICY.md` in the [`linxira-skills`](https://github.com/Linxira/linxira-skills) repository.
 - Workspace materialisation: `src/linxira_crash_watch/workspace.py` in the `linxira-crash-watch` repository.
 - System skill and manifest: the `agent/` directory in the `linxira-config-hub` repository.

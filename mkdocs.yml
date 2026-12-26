@@ -28,8 +28,8 @@ theme:
     - navigation.expand
     - content.code.copy
 
-repo_url: https://github.com/Linxira-OS/linxira-wiki
-repo_name: Linxira-OS/linxira-wiki
+repo_url: https://github.com/Linxira/linxira-wiki
+repo_name: Linxira/linxira-wiki
 
 extra_css:
   - assets/stylesheets/linxira-fonts.css
@@ -172,7 +172,7 @@ nav:
       - 快速上手（文档站）: https://linxira.github.io/zh/docs/
       - 博客: https://linxira.github.io/zh/blog/
       - 下载镜像: https://linxira.github.io/zh/download/
-      - GitHub: https://github.com/Linxira-OS
+      - GitHub: https://github.com/Linxira
 
 not_in_nav: |
   /external/debian.md

@@ -122,6 +122,6 @@ authorisation should go through [Components](components.md) and Polkit.
 ## Design notes
 
 Current behaviour and boundaries are in the
-[`linxira-kernel-manager` README](https://github.com/Linxira-OS/linxira-kernel-manager/blob/main/README.md),
+[`linxira-kernel-manager` README](https://github.com/Linxira/linxira-kernel-manager/blob/main/README.md),
 maintainer conventions in `AGENTS.md`. The driver-side boundary is in
 [Hardware and Driver Manager](hardware-driver-manager.md).

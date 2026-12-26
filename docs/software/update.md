@@ -95,6 +95,6 @@ Welcome 的更新卡只读 `status.json`，不另跑一次检查。
 
 ## 深入设计
 
-内部实现见 [`linxira-update`](https://github.com/Linxira-OS/linxira-update)
-仓库的 [`README-LINXIRA.md`](https://github.com/Linxira-OS/linxira-update/blob/main/README-LINXIRA.md)
+内部实现见 [`linxira-update`](https://github.com/Linxira/linxira-update)
+仓库的 [`README-LINXIRA.md`](https://github.com/Linxira/linxira-update/blob/main/README-LINXIRA.md)
 与 `doc/man/`；命令面与全部配置键速查见 wiki 的 `update-cli` 主题。

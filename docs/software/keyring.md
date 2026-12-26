@@ -90,6 +90,6 @@ SigLevel = Required DatabaseOptional
 ## 深入设计
 
 仓库托管与签名说明见
-[`linxira-packages`](https://github.com/Linxira-OS/linxira-packages)；
+[`linxira-packages`](https://github.com/Linxira/linxira-packages)；
 密钥环包定义见
-[`packages/packages/linxira-keyring`](https://github.com/Linxira-OS/packages/tree/main/packages/linxira-keyring)。
+[`packages/packages/linxira-keyring`](https://github.com/Linxira/packages/tree/main/packages/linxira-keyring)。

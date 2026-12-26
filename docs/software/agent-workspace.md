@@ -48,7 +48,7 @@ linxira-crash investigate <id>          # 在 debug 工作区针对某次崩溃�
 `linxira-config agent open system` 与 `linxira-crash open` 都只会在用户显式执行时
 启动 agent；没有常驻进程会自动拉起 Zeta，也不会自动消耗 token。
 
-[Welcome](https://github.com/Linxira-OS/linxira-welcome) 的主页也提供这两个工作区的
+[Welcome](https://github.com/Linxira/linxira-welcome) 的主页也提供这两个工作区的
 固定入口：每个工作区都有「打开文件夹」与「打开新的 Zeta 会话」两个按钮。打开文件夹
 会确保目录存在并在文件管理器中打开；每次点击 Zeta 按钮都会新开一个终端并启动一个
 **独立的** `zetacode` 进程与会话，不复用已有窗口。
@@ -143,6 +143,6 @@ agent 工作区也没有被守护注册。两者的路径、生命周期与用�
 ## 深入设计
 
 `debug` 工作区的布局与分流规则见
-[`linxira-crash-watch`](https://github.com/Linxira-OS/linxira-crash-watch)
+[`linxira-crash-watch`](https://github.com/Linxira/linxira-crash-watch)
 的 `document/crash-watch-design.md`。`system` 工作区的命令面见
-[`linxira-config-hub`](https://github.com/Linxira-OS/linxira-config-hub) 的 `README.md`。
+[`linxira-config-hub`](https://github.com/Linxira/linxira-config-hub) 的 `README.md`。

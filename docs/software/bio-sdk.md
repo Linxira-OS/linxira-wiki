@@ -100,8 +100,8 @@ rootfs 与升级契约发布。
 ## 深入设计
 
 仓库与产品说明见
-[Linxira-OS/linxira-bio-sdk](https://github.com/Linxira-OS/linxira-bio-sdk)；
+[Linxira/linxira-bio-sdk](https://github.com/Linxira/linxira-bio-sdk)；
 权威的使用与 SDK 文档是该仓库的
-[GitHub Wiki](https://github.com/Linxira-OS/linxira-bio-sdk/wiki)；架构、运行时
+[GitHub Wiki](https://github.com/Linxira/linxira-bio-sdk/wiki)；架构、运行时
 管理、数据格式与执行策略等设计文档在仓库的
-[docs/](https://github.com/Linxira-OS/linxira-bio-sdk/tree/main/docs) 目录。
+[docs/](https://github.com/Linxira/linxira-bio-sdk/tree/main/docs) 目录。

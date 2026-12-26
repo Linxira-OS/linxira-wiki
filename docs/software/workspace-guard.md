@@ -17,7 +17,7 @@ agent 在用户的工作区里以**完整的用户权限**运行。它能 `rm -r
 |---|---|---|
 | 快照与恢复的执行 | [`linxira-components`](components.md) | `linxira-components-guard` 的 snapshot / restore，以及快照定时器 |
 | 仓库目录、注册、启用 | [`linxira-config`](config.md) | `linxira-config workspace-guard enable` |
-| 装机时写入同盘配置 | [`linxira-iso-direct`](https://github.com/Linxira-OS/linxira-iso-direct) | `shellprocess@linxira-workspace-guard` 装机脚本 |
+| 装机时写入同盘配置 | [`linxira-iso-direct`](https://github.com/Linxira/linxira-iso-direct) | `shellprocess@linxira-workspace-guard` 装机脚本 |
 | 文档 | 本 wiki | 本页与 `ai/topics/workspace-guard.md` |
 
 **不归它**：不备份系统本身（那是 timeshift 的事），不备份用户主目录整体，
@@ -131,5 +131,5 @@ sudo linxira-components-guard unregister ~/Linxira-OS
 
 ## 深入设计
 
-保留策略与快照目录布局由 [`linxira-components`](https://github.com/Linxira-OS/linxira-components) 负责；权限分层写在 [`AGENTS.md`](https://github.com/Linxira-OS/linxira-components/blob/main/AGENTS.md)。
+保留策略与快照目录布局由 [`linxira-components`](https://github.com/Linxira/linxira-components) 负责；权限分层写在 [`AGENTS.md`](https://github.com/Linxira/linxira-components/blob/main/AGENTS.md)。
 机器可读摘要见 `linxira-wiki show workspace-guard`。

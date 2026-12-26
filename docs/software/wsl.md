@@ -146,5 +146,5 @@ LINXIRA_MIRROR=https://mirrors.aliyun.com/archlinux ./build-wsl-rootfs.sh
 
 ## 深入设计
 
-仓库与构建说明见 [`linxira-wsl`](https://github.com/Linxira-OS/linxira-wsl)
+仓库与构建说明见 [`linxira-wsl`](https://github.com/Linxira/linxira-wsl)
 的 `README.md`；包清单与构建约束见同仓 `wsl-packages.x86_64` 与 `AGENTS.md`。

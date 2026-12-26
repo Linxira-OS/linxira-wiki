@@ -21,7 +21,7 @@ catalog 的只读查询、`tui` 数字菜单、固定 agent 工作区（`system`
 - **装软件不归它**。软件安装、分组与组件由 [`linxira-components`](components.md) 产出 plan。
   CLI 里的 `install` / `workflow` 入口会直接拒绝并指向正确的归属。
 - **系统恢复不归它**。出问题要证据包时用 [`linxira-recovery-diagnostics`](recovery.md)。
-- **catalog 内容不归它**。应用、组件与 bundle 的数据在 [`linxira-catalog`](https://github.com/Linxira-OS/linxira-catalog)；
+- **catalog 内容不归它**。应用、组件与 bundle 的数据在 [`linxira-catalog`](https://github.com/Linxira/linxira-catalog)；
   CLI 只按 catalog ID 查询，不展开、不应用任何记录。
 - **安装逻辑不归它**。`stack` 只是到 `linxira-component-manager` 的转发桥，
   plan → confirm → apply 仍在 [`linxira-components`](components.md) 里完成。
@@ -131,4 +131,4 @@ linxira-config agent status --json
 ## 深入设计
 
 [配置中心](https://linxira.github.io/linxira-wiki/Linxira%20%E7%89%B9%E6%80%A7/config-hub/) ·
-命令面、根权限边界与开发约定见 [`linxira-config-hub`](https://github.com/Linxira-OS/linxira-config-hub) 仓库的 `README.md` 与 `AGENTS.md`。
+命令面、根权限边界与开发约定见 [`linxira-config-hub`](https://github.com/Linxira/linxira-config-hub) 仓库的 `README.md` 与 `AGENTS.md`。

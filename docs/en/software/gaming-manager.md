@@ -121,5 +121,5 @@ according to filesystem permissions.
 
 The state database is local SQLite; launch rules, prefix boundaries and the backup
 command are documented in
-[`linxira-gaming-manager`](https://github.com/Linxira-OS/linxira-gaming-manager). The
+[`linxira-gaming-manager`](https://github.com/Linxira/linxira-gaming-manager). The
 transaction shape is described under [Components](components.md).

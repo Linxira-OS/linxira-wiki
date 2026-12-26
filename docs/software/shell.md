@@ -38,7 +38,7 @@ Starship 深色主题在 `/etc/linxira/shell/starship.toml`。已有用户想套
 配置：
 
 ```bash
-git clone https://github.com/Linxira-OS/linxira-shell.git
+git clone https://github.com/Linxira/linxira-shell.git
 cd linxira-shell
 ./apply.sh fish linxira-dark
 ```
@@ -101,5 +101,5 @@ Linxira 的配置格式。
 
 ## 深入设计
 
-仓库：<https://github.com/Linxira-OS/linxira-shell>。本 wiki 只写职责边界与
+仓库：<https://github.com/Linxira/linxira-shell>。本 wiki 只写职责边界与
 用户入口；内部实现、版本与 CI 以仓库为准。

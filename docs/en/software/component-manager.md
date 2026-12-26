@@ -132,4 +132,4 @@ bypasses the Polkit prompt; the only elevation path this project defines is
 A complete nested example is in `examples/catalog-v3.example.json` in the repository.
 The transaction shape is described under [Components](components.md); implementation
 lives in
-[`linxira-component-manager`](https://github.com/Linxira-OS/linxira-component-manager).
+[`linxira-component-manager`](https://github.com/Linxira/linxira-component-manager).

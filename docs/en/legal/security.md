@@ -43,7 +43,7 @@ The signing public key ships with the system keyring package. Installing Linxira
 
 Do **not** post exploit details in public issues, discussions or social media. The correct route is:
 
-1. Open the repository of the affected component, for example <https://github.com/Linxira-OS>, and go to the **Security** tab.
+1. Open the repository of the affected component, for example <https://github.com/Linxira>, and go to the **Security** tab.
 2. Choose **Report a vulnerability** to submit through a GitHub Security Advisory; only repository maintainers can see it.
 3. Include the affected component and version, the impact (privilege escalation, remote trigger, which data is exposed), minimal reproduction steps, and any proposed fix if you have one.
 4. Keep it private until a fix ships; the maintainers will coordinate the public disclosure date with you.

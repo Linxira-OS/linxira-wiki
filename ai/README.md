@@ -1,6 +1,6 @@
 # Linxira Wiki — AI 资产
 
-本目录是 [Linxira 官方手册](https://github.com/Linxira-OS/linxira-wiki) 的机器可读形态。
+本目录是 [Linxira 官方手册](https://github.com/Linxira/linxira-wiki) 的机器可读形态。
 人读形态是同源的 `docs/`（mkdocs 站点），AI 形态是本目录。人与 AI 读的是同一批内容，没有第二份真相。
 
 ## 怎么读

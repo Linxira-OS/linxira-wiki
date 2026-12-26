@@ -61,4 +61,4 @@ Checking, listing, the tray, notifications and `--gen-config`/`--show-config` ne
 
 ## Deeper design
 
-The implementation is in the [`linxira-update`](https://github.com/Linxira-OS/linxira-update) repository — see [`README-LINXIRA.md`](https://github.com/Linxira-OS/linxira-update/blob/main/README-LINXIRA.md) and `doc/man/`. The command surface and every configuration key are also in the wiki's `update-cli` topic.
+The implementation is in the [`linxira-update`](https://github.com/Linxira/linxira-update) repository — see [`README-LINXIRA.md`](https://github.com/Linxira/linxira-update/blob/main/README-LINXIRA.md) and `doc/man/`. The command surface and every configuration key are also in the wiki's `update-cli` topic.

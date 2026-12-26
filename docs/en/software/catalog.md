@@ -67,9 +67,9 @@ Consumers read those fixed paths and present them in their own UI:
 | Consumer | Purpose |
 |---|---|
 | Installer | Desktop, application and component selection during installation |
-| [Package Center](https://github.com/Linxira-OS/linxira-package-center) | Installed-state and software presentation |
-| [Component Manager](https://github.com/Linxira-OS/linxira-component-manager) | Runtime, tool and capability state |
-| [Completion Agent](https://github.com/Linxira-OS/linxira-completion-agent) | First-online completion plan |
+| [Package Center](https://github.com/Linxira/linxira-package-center) | Installed-state and software presentation |
+| [Component Manager](https://github.com/Linxira/linxira-component-manager) | Runtime, tool and capability state |
+| [Completion Agent](https://github.com/Linxira/linxira-completion-agent) | First-online completion plan |
 | [Components](components.md) | Transaction plans built from leaf IDs |
 
 Maintainer validation:
@@ -98,5 +98,5 @@ packaging.
 
 ## Design notes
 
-See [`linxira-catalog`](https://github.com/Linxira-OS/linxira-catalog). How transactions
+See [`linxira-catalog`](https://github.com/Linxira/linxira-catalog). How transactions
 consume leaf IDs is described in [Components](components.md).

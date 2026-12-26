@@ -144,6 +144,6 @@ private permissions; a plan directory that is itself a symlink is rejected.
 ## Design notes
 
 Current behaviour and boundaries are in the
-[`linxira-hardware-driver-manager` README](https://github.com/Linxira-OS/linxira-hardware-driver-manager/blob/main/README.md),
+[`linxira-hardware-driver-manager` README](https://github.com/Linxira/linxira-hardware-driver-manager/blob/main/README.md),
 maintainer conventions in `AGENTS.md`. The transaction shape is described in
 [Components](components.md).

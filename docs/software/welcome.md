@@ -98,6 +98,6 @@ Config CLI 只是在当前桌面默认终端里打开（KDE 用 `konsole --hold 
 
 ## 深入设计
 
-内部实现见 [`linxira-welcome`](https://github.com/Linxira-OS/linxira-welcome)
-仓库；目录与回执的契约分别见 [Linxira Catalog](https://github.com/Linxira-OS/linxira-catalog)
+内部实现见 [`linxira-welcome`](https://github.com/Linxira/linxira-welcome)
+仓库；目录与回执的契约分别见 [Linxira Catalog](https://github.com/Linxira/linxira-catalog)
 和[快速配置系统软件](package-center.md)。

@@ -75,5 +75,5 @@ Polkit 授权。它自己不提权，也不接收 root 命令。
 ## 深入设计
 
 回执与 catalog 的绑定规则、条目分类与状态文件格式见
-[`linxira-completion-agent`](https://github.com/Linxira-OS/linxira-completion-agent)
+[`linxira-completion-agent`](https://github.com/Linxira/linxira-completion-agent)
 仓库；事务形状见 [Components](components.md)。

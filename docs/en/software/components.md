@@ -12,7 +12,7 @@ Any action in the system that changes the machine needs one uniform shape: compu
 
 **It does not own**:
 
-- **Deciding what gets installed.** The software and component lists live in [`linxira-catalog`](https://github.com/Linxira-OS/linxira-catalog).
+- **Deciding what gets installed.** The software and component lists live in [`linxira-catalog`](https://github.com/Linxira/linxira-catalog).
 - **UI.** The interfaces are in `linxira-package-center` and `linxira-component-manager`; they call this project and do not copy its logic.
 - **General settings.** Mirrors, SSH, firewall and so on are in [`linxira-config`](config.md).
 
@@ -68,4 +68,4 @@ A drift check sits between the plan file and the apply: if the system state chan
 
 ## Deeper design
 
-[Direct Arch architecture](../features/architecture.md) · transaction design and the trust boundary are in [`docs/TRANSACTION_BACKEND.md`](https://github.com/Linxira-OS/linxira-components/blob/main/docs/TRANSACTION_BACKEND.md) in the [`linxira-components`](https://github.com/Linxira-OS/linxira-components) repository.
+[Direct Arch architecture](../features/architecture.md) · transaction design and the trust boundary are in [`docs/TRANSACTION_BACKEND.md`](https://github.com/Linxira/linxira-components/blob/main/docs/TRANSACTION_BACKEND.md) in the [`linxira-components`](https://github.com/Linxira/linxira-components) repository.

@@ -17,7 +17,7 @@ transaction-planning、confirmation、privileged-apply、receipts 的项目。
 
 **不归它**：
 
-- **不决定「装什么」**。软件与组件的清单在 [`linxira-catalog`](https://github.com/Linxira-OS/linxira-catalog)。
+- **不决定「装什么」**。软件与组件的清单在 [`linxira-catalog`](https://github.com/Linxira/linxira-catalog)。
 - **不做 UI**。界面在 `linxira-package-center` 与 `linxira-component-manager`，它们调用本项目，不复制本项目的逻辑。
 - **不做通用设置**。镜像源、SSH、防火墙等在 [`linxira-config`](config.md)。
 
@@ -83,4 +83,4 @@ linxira-components-guard restore <id> --target ~/ws-restored
 ## 深入设计
 
 [Direct Arch 架构](https://linxira.github.io/linxira-wiki/Linxira%20%E7%89%B9%E6%80%A7/architecture/) ·
-事务设计与信任边界见 [`linxira-components`](https://github.com/Linxira-OS/linxira-components) 仓库的 [`docs/TRANSACTION_BACKEND.md`](https://github.com/Linxira-OS/linxira-components/blob/main/docs/TRANSACTION_BACKEND.md)。
+事务设计与信任边界见 [`linxira-components`](https://github.com/Linxira/linxira-components) 仓库的 [`docs/TRANSACTION_BACKEND.md`](https://github.com/Linxira/linxira-components/blob/main/docs/TRANSACTION_BACKEND.md)。

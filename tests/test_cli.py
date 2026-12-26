@@ -138,10 +138,10 @@ def test_repository_url_uses_registry_owner():
         generator.repository_url("extendai-lab-cli", "BOHUYESHAN-APB")
         == "https://github.com/BOHUYESHAN-APB/extendai-lab-cli"
     )
-    assert generator.repository_url("linxira-os", "Linxira-OS") == "https://github.com/Linxira-OS/linxira-os"
+    assert generator.repository_url("linxira-os", "Linxira") == "https://github.com/Linxira/linxira-os"
     # 历史条目(deprecated/deleted)没有 owner, 回退组织账号
-    assert generator.repository_url("linxira-hello") == "https://github.com/Linxira-OS/linxira-hello"
-    assert generator.repository_url("linxira-wallpapers", None) == "https://github.com/Linxira-OS/linxira-wallpapers"
+    assert generator.repository_url("linxira-hello") == "https://github.com/Linxira/linxira-hello"
+    assert generator.repository_url("linxira-wallpapers", None) == "https://github.com/Linxira/linxira-wallpapers"
 
     entries = generator.parse_repositories(
         "repositories:\n"

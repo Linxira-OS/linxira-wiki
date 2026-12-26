@@ -116,6 +116,6 @@ missing is disabled.
 ## Further reading
 
 Implementation lives in the
-[`linxira-welcome`](https://github.com/Linxira-OS/linxira-welcome) repository. Catalog
+[`linxira-welcome`](https://github.com/Linxira/linxira-welcome) repository. Catalog
 and receipt contracts are described under [Catalog](catalog.md) and
 [Package Center](package-center.md).

@@ -115,42 +115,42 @@ The `owner`, `owns` and `lifecycle` columns below come from `linxira-os/governan
 
 | Repository | owner | owns | lifecycle |
 |---|---|---|---|
-| [`linxira-os`](https://github.com/Linxira-OS/linxira-os) | Linxira-OS | product-architecture、repository-governance、support-matrix、release-manifests | active |
-| [`linxira-iso-direct`](https://github.com/Linxira-OS/linxira-iso-direct) | Linxira-OS | live-profile、installer-configuration、target-manifests、iso-build | active |
-| [`packages`](https://github.com/Linxira-OS/packages) | Linxira-OS | pkgbuilds、package-ci、signed-repository-publication | active |
-| [`linxira-packages`](https://github.com/Linxira-OS/linxira-packages) | Linxira-OS | package-repository-hosting、repository-metadata | active |
-| [`linxira-keys`](https://github.com/Linxira-OS/linxira-keys) | Linxira-OS | signing-keys、keyring-distribution | active |
-| [`linxira-catalog`](https://github.com/Linxira-OS/linxira-catalog) | Linxira-OS | catalog-schema、applications、capabilities、presets、desktop-metadata | active |
-| [`linxira-components`](https://github.com/Linxira-OS/linxira-components) | Linxira-OS | transaction-planning、confirmation、privileged-apply、receipts | active |
-| [`linxira-package-center`](https://github.com/Linxira-OS/linxira-package-center) | Linxira-OS | package-center-ui、installed-state-presentation | active |
-| [`linxira-component-manager`](https://github.com/Linxira-OS/linxira-component-manager) | Linxira-OS | component-manager-ui、capability-state-presentation | active |
-| [`linxira-gaming-manager`](https://github.com/Linxira-OS/linxira-gaming-manager) | Linxira-OS | gaming-library、compatibility-launch、user-backup | active |
-| [`linxira-update`](https://github.com/Linxira-OS/linxira-update) | Linxira-OS | system-update、update-status、update-tray | active |
-| [`linxira-completion-agent`](https://github.com/Linxira-OS/linxira-completion-agent) | Linxira-OS | first-online-plan-presentation、completion-state、transaction-delegation | active |
-| [`linxira-hwd-detector`](https://github.com/Linxira-OS/linxira-hwd-detector) | Linxira-OS | read-only-hardware-detection、hardware-fact-contract | active |
-| [`linxira-hardware-driver-manager`](https://github.com/Linxira-OS/linxira-hardware-driver-manager) | Linxira-OS | driver-policy-ui、kernel-dkms-report、driver-plan | active |
-| [`linxira-kernel-manager`](https://github.com/Linxira-OS/linxira-kernel-manager) | Linxira-OS | kernel-policy-ui、boot-state-report、kernel-plan | active |
-| [`linxira-recovery-diagnostics`](https://github.com/Linxira-OS/linxira-recovery-diagnostics) | Linxira-OS | recovery-readiness、repair-plan、private-support-bundle | active |
-| [`linxira-crash-watch`](https://github.com/Linxira-OS/linxira-crash-watch) | Linxira-OS | crash-diagnosis、crash-window、debug-workspace | active |
-| [`linxira-welcome`](https://github.com/Linxira-OS/linxira-welcome) | Linxira-OS | welcome-status、lifecycle-guidance、fixed-tool-routing | active |
-| [`linxira-config-hub`](https://github.com/Linxira-OS/linxira-config-hub) | Linxira-OS | linxira-cli、diagnostics、runtime-adapters、source-adapters、ssh-network-plans | active |
-| [`linxira-shell`](https://github.com/Linxira-OS/linxira-shell) | Linxira-OS | shell-profiles、starship-themes、terminal-color-schemes | active |
-| [`linxira-artwork`](https://github.com/Linxira-OS/linxira-artwork) | Linxira-OS | brand-assets、terminal-artwork、visual-policy | active |
-| [`linxira-plymouth-theme`](https://github.com/Linxira-OS/linxira-plymouth-theme) | Linxira-OS | plymouth-boot-theme | active |
-| [`linxira-hooks`](https://github.com/Linxira-OS/linxira-hooks) | Linxira-OS | pacman-hooks、reboot-state | review-required |
-| [`linxira-wiki`](https://github.com/Linxira-OS/linxira-wiki) | Linxira-OS | user-documentation | active |
-| [`Linxira-OS.github.io`](https://github.com/Linxira-OS/Linxira-OS.github.io) | Linxira-OS | public-website、publication-endpoint | active |
-| [`linxira-wsl`](https://github.com/Linxira-OS/linxira-wsl) | Linxira-OS | wsl-distribution-image、wsl-rootfs-build | active |
-| [`linxira-hello`](https://github.com/Linxira-OS/linxira-hello) | Linxira-OS (fallback) | — | deprecated |
-| [`linxira-iso`](https://github.com/Linxira-OS/linxira-iso) | Linxira-OS (fallback) | — | deprecated |
+| [`linxira-os`](https://github.com/Linxira/linxira-os) | Linxira | product-architecture、repository-governance、support-matrix、release-manifests | active |
+| [`linxira-iso-direct`](https://github.com/Linxira/linxira-iso-direct) | Linxira | live-profile、installer-configuration、target-manifests、iso-build | active |
+| [`packages`](https://github.com/Linxira/packages) | Linxira | pkgbuilds、package-ci、signed-repository-publication | active |
+| [`linxira-packages`](https://github.com/Linxira/linxira-packages) | Linxira | package-repository-hosting、repository-metadata | active |
+| [`linxira-keys`](https://github.com/Linxira/linxira-keys) | Linxira | signing-keys、keyring-distribution | active |
+| [`linxira-catalog`](https://github.com/Linxira/linxira-catalog) | Linxira | catalog-schema、applications、capabilities、presets、desktop-metadata | active |
+| [`linxira-components`](https://github.com/Linxira/linxira-components) | Linxira | transaction-planning、confirmation、privileged-apply、receipts | active |
+| [`linxira-package-center`](https://github.com/Linxira/linxira-package-center) | Linxira | package-center-ui、installed-state-presentation | active |
+| [`linxira-component-manager`](https://github.com/Linxira/linxira-component-manager) | Linxira | component-manager-ui、capability-state-presentation | active |
+| [`linxira-gaming-manager`](https://github.com/Linxira/linxira-gaming-manager) | Linxira | gaming-library、compatibility-launch、user-backup | active |
+| [`linxira-update`](https://github.com/Linxira/linxira-update) | Linxira | system-update、update-status、update-tray | active |
+| [`linxira-completion-agent`](https://github.com/Linxira/linxira-completion-agent) | Linxira | first-online-plan-presentation、completion-state、transaction-delegation | active |
+| [`linxira-hwd-detector`](https://github.com/Linxira/linxira-hwd-detector) | Linxira | read-only-hardware-detection、hardware-fact-contract | active |
+| [`linxira-hardware-driver-manager`](https://github.com/Linxira/linxira-hardware-driver-manager) | Linxira | driver-policy-ui、kernel-dkms-report、driver-plan | active |
+| [`linxira-kernel-manager`](https://github.com/Linxira/linxira-kernel-manager) | Linxira | kernel-policy-ui、boot-state-report、kernel-plan | active |
+| [`linxira-recovery-diagnostics`](https://github.com/Linxira/linxira-recovery-diagnostics) | Linxira | recovery-readiness、repair-plan、private-support-bundle | active |
+| [`linxira-crash-watch`](https://github.com/Linxira/linxira-crash-watch) | Linxira | crash-diagnosis、crash-window、debug-workspace | active |
+| [`linxira-welcome`](https://github.com/Linxira/linxira-welcome) | Linxira | welcome-status、lifecycle-guidance、fixed-tool-routing | active |
+| [`linxira-config-hub`](https://github.com/Linxira/linxira-config-hub) | Linxira | linxira-cli、diagnostics、runtime-adapters、source-adapters、ssh-network-plans | active |
+| [`linxira-shell`](https://github.com/Linxira/linxira-shell) | Linxira | shell-profiles、starship-themes、terminal-color-schemes | active |
+| [`linxira-artwork`](https://github.com/Linxira/linxira-artwork) | Linxira | brand-assets、terminal-artwork、visual-policy | active |
+| [`linxira-plymouth-theme`](https://github.com/Linxira/linxira-plymouth-theme) | Linxira | plymouth-boot-theme | active |
+| [`linxira-hooks`](https://github.com/Linxira/linxira-hooks) | Linxira | pacman-hooks、reboot-state | review-required |
+| [`linxira-wiki`](https://github.com/Linxira/linxira-wiki) | Linxira | user-documentation | active |
+| [`Linxira.github.io`](https://github.com/Linxira/Linxira.github.io) | Linxira | public-website、publication-endpoint | active |
+| [`linxira-wsl`](https://github.com/Linxira/linxira-wsl) | Linxira | wsl-distribution-image、wsl-rootfs-build | active |
+| [`linxira-hello`](https://github.com/Linxira/linxira-hello) | Linxira (fallback) | — | deprecated |
+| [`linxira-iso`](https://github.com/Linxira/linxira-iso) | Linxira (fallback) | — | deprecated |
 | [`extendai-lab-cli`](https://github.com/BOHUYESHAN-APB/extendai-lab-cli) | BOHUYESHAN-APB | extendai-cli | deprecated |
 | [`extendai-lab-Studio`](https://github.com/BOHUYESHAN-APB/extendai-lab-Studio) | BOHUYESHAN-APB | extendai-studio | deprecated |
 | [`linxira-pulse`](https://github.com/BOHUYESHAN-APB/linxira-pulse) | BOHUYESHAN-APB | ai-assistant | deprecated |
-| [`linxira-skills`](https://github.com/Linxira-OS/linxira-skills) | Linxira-OS | skill-platform | independent |
-| [`linxira-bio-sdk`](https://github.com/Linxira-OS/linxira-bio-sdk) | Linxira-OS | bio-sdk | independent |
-| [`linxira-knowledge-base`](https://github.com/Linxira-OS/linxira-knowledge-base) | Linxira-OS | knowledge-base | independent |
-| [`linxira-zeta`](https://github.com/Linxira-OS/linxira-zeta) | Linxira-OS | zeta | independent |
-| [`TSP-sdk`](https://github.com/Linxira-OS/TSP-sdk) | Linxira-OS | tsp-sdk | independent |
+| [`linxira-skills`](https://github.com/Linxira/linxira-skills) | Linxira | skill-platform | independent |
+| [`linxira-bio-sdk`](https://github.com/Linxira/linxira-bio-sdk) | Linxira | bio-sdk | independent |
+| [`linxira-knowledge-base`](https://github.com/Linxira/linxira-knowledge-base) | Linxira | knowledge-base | independent |
+| [`linxira-zeta`](https://github.com/Linxira/linxira-zeta) | Linxira | zeta | independent |
+| [`TSP-sdk`](https://github.com/Linxira/TSP-sdk) | Linxira | tsp-sdk | independent |
 
 Deleted repositories are not listed here; the reasons are in the comments at the end of the registry.
 
@@ -178,7 +178,7 @@ linxira-wiki manifest
 
 ### Further design
 
-The internal design of each project lives in that repository's `document/` directory, not here. The source of the ownership data is [`linxira-os/governance/repositories.yaml`](https://github.com/Linxira-OS/linxira-os/blob/master/governance/repositories.yaml); `ai/manifest.json` in this package is generated from that file and is never hand-edited.
+The internal design of each project lives in that repository's `document/` directory, not here. The source of the ownership data is [`linxira-os/governance/repositories.yaml`](https://github.com/Linxira/linxira-os/blob/master/governance/repositories.yaml); `ai/manifest.json` in this package is generated from that file and is never hand-edited.
 
 ---
 

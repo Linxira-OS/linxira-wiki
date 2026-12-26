@@ -77,5 +77,5 @@ lrd 不持有 sudo，也不接受用户传入的命令或参数。
 
 ## 深入设计
 
-内部实现与安全边界见 [`linxira-recovery-diagnostics`](https://github.com/Linxira-OS/linxira-recovery-diagnostics)
+内部实现与安全边界见 [`linxira-recovery-diagnostics`](https://github.com/Linxira/linxira-recovery-diagnostics)
 仓库的 `README.md`。

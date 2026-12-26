@@ -112,5 +112,5 @@ CHWD tool surface, not the daily privilege entry point.
 
 Upstream provenance and the fork point are in the repository's `UPSTREAM.md`; current
 behaviour and boundaries are in the
-[`linxira-hwd-detector` README](https://github.com/Linxira-OS/linxira-hwd-detector/blob/main/README.md).
+[`linxira-hwd-detector` README](https://github.com/Linxira/linxira-hwd-detector/blob/main/README.md).
 Maintainer conventions are in `AGENTS.md`. The licence is GPL-3.0-only.

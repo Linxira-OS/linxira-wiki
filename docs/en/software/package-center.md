@@ -24,7 +24,7 @@ presentation, and the continuation prompt for software deferred during installat
   [Components](components.md); this UI only calls them.
 - **Metadata and policy.** Which applications exist, how they are grouped and whether
   they are recommended comes from
-  [`linxira-catalog`](https://github.com/Linxira-OS/linxira-catalog).
+  [`linxira-catalog`](https://github.com/Linxira/linxira-catalog).
 - **Configuration and diagnostics.** Mirrors, SSH and firewall belong to
   [Config](config.md).
 - **Removal.** Phase 1 installs only. There is no removal entry point until the shared
@@ -111,4 +111,4 @@ UI as root and do not wrap it in `sudo`.
 
 Product boundaries are in the repository's `docs/BOUNDARIES.md`. The transaction shape
 is described under [Components](components.md); implementation lives in
-[`linxira-package-center`](https://github.com/Linxira-OS/linxira-package-center).
+[`linxira-package-center`](https://github.com/Linxira/linxira-package-center).

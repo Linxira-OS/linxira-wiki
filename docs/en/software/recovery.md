@@ -73,4 +73,4 @@ It neither crashes nor asks for authorisation.
 
 ## Deeper design
 
-Implementation and safety boundaries are in the [`linxira-recovery-diagnostics`](https://github.com/Linxira-OS/linxira-recovery-diagnostics) README.
+Implementation and safety boundaries are in the [`linxira-recovery-diagnostics`](https://github.com/Linxira/linxira-recovery-diagnostics) README.

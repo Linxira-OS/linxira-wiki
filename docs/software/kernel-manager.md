@@ -112,6 +112,6 @@ linxira-kernel-manager --plan org.linxira.bootloader.refresh-grub.v1
 ## 深入设计
 
 当前行为与边界见
-[`linxira-kernel-manager` README](https://github.com/Linxira-OS/linxira-kernel-manager/blob/main/README.md)，
+[`linxira-kernel-manager` README](https://github.com/Linxira/linxira-kernel-manager/blob/main/README.md)，
 维护者约定见仓库的 `AGENTS.md`；内核与驱动的交界见
 [硬件与驱动管理器](hardware-driver-manager.md)。

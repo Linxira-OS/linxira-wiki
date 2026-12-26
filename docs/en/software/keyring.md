@@ -106,6 +106,6 @@ Users do not import the public key or set trust by hand: `post_install` and
 ## Design notes
 
 Repository hosting and signing are documented in
-[`linxira-packages`](https://github.com/Linxira-OS/linxira-packages). The package definition
+[`linxira-packages`](https://github.com/Linxira/linxira-packages). The package definition
 is in
-[`packages/packages/linxira-keyring`](https://github.com/Linxira-OS/packages/tree/main/packages/linxira-keyring).
+[`packages/packages/linxira-keyring`](https://github.com/Linxira/packages/tree/main/packages/linxira-keyring).

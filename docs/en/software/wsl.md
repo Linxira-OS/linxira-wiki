@@ -107,4 +107,4 @@ It checks licences, brand assets, the fastfetch identity, catalog component entr
 
 ## Further design
 
-Repository and build notes are in the [`linxira-wsl`](https://github.com/Linxira-OS/linxira-wsl) `README.md`; the package manifest and build constraints are `wsl-packages.x86_64` and `AGENTS.md` in the same repository.
+Repository and build notes are in the [`linxira-wsl`](https://github.com/Linxira/linxira-wsl) `README.md`; the package manifest and build constraints are `wsl-packages.x86_64` and `AGENTS.md` in the same repository.

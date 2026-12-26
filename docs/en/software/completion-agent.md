@@ -92,5 +92,5 @@ elevates on its own and accepts no root commands.
 ## Further reading
 
 Receipt/catalog binding rules, item classification and the state file format are in the
-[`linxira-completion-agent`](https://github.com/Linxira-OS/linxira-completion-agent)
+[`linxira-completion-agent`](https://github.com/Linxira/linxira-completion-agent)
 repository. The transaction shape is described under [Components](components.md).

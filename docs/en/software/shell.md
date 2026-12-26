@@ -41,7 +41,7 @@ from `/etc/skel`; the dark Starship theme is at
 `/etc/linxira/shell/starship.toml`. Existing users can apply the same source:
 
 ```bash
-git clone https://github.com/Linxira-OS/linxira-shell.git
+git clone https://github.com/Linxira/linxira-shell.git
 cd linxira-shell
 ./apply.sh fish linxira-dark
 ```
@@ -110,6 +110,6 @@ use `apply.sh` as above. Do not describe the repository script as an existing
 
 ## Deep design
 
-Repository: <https://github.com/Linxira-OS/linxira-shell>. This wiki covers
+Repository: <https://github.com/Linxira/linxira-shell>. This wiki covers
 boundaries and user entry points only; implementation, versions and CI live in
 the repository.

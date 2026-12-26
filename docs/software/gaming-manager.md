@@ -109,5 +109,5 @@ restic 自己打开校验，`restic` 未安装时程序直接报错。
 ## 深入设计
 
 状态库与活动记录是本地 SQLite；兼容启动规则、prefix 边界与备份命令都写在
-[`linxira-gaming-manager`](https://github.com/Linxira-OS/linxira-gaming-manager)
+[`linxira-gaming-manager`](https://github.com/Linxira/linxira-gaming-manager)
 仓库里。事务形状见 [Components](components.md)。

@@ -127,5 +127,5 @@ linxira-hardware-driver-manager --plan org.linxira.driver.intel-mesa.v1 --json
 ## 深入设计
 
 当前行为与边界见
-[`linxira-hardware-driver-manager` README](https://github.com/Linxira-OS/linxira-hardware-driver-manager/blob/main/README.md)，
+[`linxira-hardware-driver-manager` README](https://github.com/Linxira/linxira-hardware-driver-manager/blob/main/README.md)，
 维护者约定见仓库的 `AGENTS.md`；事务形态见 [Components](components.md)。

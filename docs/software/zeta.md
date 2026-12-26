@@ -104,8 +104,8 @@ npm 或 Bun 的用户级全局安装即可使用，不需要系统 root，也不
 ## 深入设计
 
 权威运行时文档随产品发布在
-[linxira-zeta/docs](https://github.com/Linxira-OS/linxira-zeta/tree/main/docs)：
+[linxira-zeta/docs](https://github.com/Linxira/linxira-zeta/tree/main/docs)：
 工具、工具调用转换、技能、协议、配置与 Zeta 功能都在那里，安装、CLI 参考与配置
 也以该目录为准。产品概览与平台矩阵见
-[README](https://github.com/Linxira-OS/linxira-zeta)：仓库
-[Linxira-OS/linxira-zeta](https://github.com/Linxira-OS/linxira-zeta)。
+[README](https://github.com/Linxira/linxira-zeta)：仓库
+[Linxira/linxira-zeta](https://github.com/Linxira/linxira-zeta)。

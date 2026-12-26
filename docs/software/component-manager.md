@@ -115,4 +115,4 @@ GUI、TUI 与 CLI 的授权模式默认是 `auto`：**以 root 运行时直接�
 
 嵌套示例见仓库的 `examples/catalog-v3.example.json`；事务形状见
 [Components](components.md)，内部实现见
-[`linxira-component-manager`](https://github.com/Linxira-OS/linxira-component-manager)。
+[`linxira-component-manager`](https://github.com/Linxira/linxira-component-manager)。

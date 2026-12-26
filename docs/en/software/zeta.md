@@ -122,9 +122,9 @@ boundary, not Zeta's behaviour.
 ## Further design
 
 The authoritative runtime documentation ships with the product at
-[linxira-zeta/docs](https://github.com/Linxira-OS/linxira-zeta/tree/main/docs): tools,
+[linxira-zeta/docs](https://github.com/Linxira/linxira-zeta/tree/main/docs): tools,
 tool-call conversion, skills, protocols, configuration and Zeta features, and the place
 where installation, CLI reference and configuration are documented. The product overview
 and platform matrix are in the
-[README](https://github.com/Linxira-OS/linxira-zeta): repository
-[Linxira-OS/linxira-zeta](https://github.com/Linxira-OS/linxira-zeta).
+[README](https://github.com/Linxira/linxira-zeta): repository
+[Linxira/linxira-zeta](https://github.com/Linxira/linxira-zeta).

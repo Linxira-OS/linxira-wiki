@@ -227,8 +227,8 @@ KDE Plasma 会为五个动作渲染按钮。COSMIC 当前版本能收到动作�
 ## 深入设计
 
 崩溃分类、队列推进、批次布局与 `dumpRef` 的解析规则见
-[crash-watch-design.md](https://github.com/Linxira-OS/linxira-crash-watch/blob/main/document/crash-watch-design.md)。
+[crash-watch-design.md](https://github.com/Linxira/linxira-crash-watch/blob/main/document/crash-watch-design.md)。
 
 | 项目 | 仓库 |
 |---|---|
-| 崩溃监视 | [`linxira-crash-watch`](https://github.com/Linxira-OS/linxira-crash-watch) |
+| 崩溃监视 | [`linxira-crash-watch`](https://github.com/Linxira/linxira-crash-watch) |

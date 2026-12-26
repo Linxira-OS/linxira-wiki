@@ -16,7 +16,7 @@
   ],
   "repositories": [
     {
-      "detail": "https://github.com/Linxira-OS/linxira-os",
+      "detail": "https://github.com/Linxira/linxira-os",
       "lifecycle": "active",
       "name": "linxira-os",
       "owns": [
@@ -27,7 +27,7 @@
       ]
     },
     {
-      "detail": "https://github.com/Linxira-OS/linxira-iso-direct",
+      "detail": "https://github.com/Linxira/linxira-iso-direct",
       "lifecycle": "active",
       "name": "linxira-iso-direct",
       "owns": [
@@ -38,7 +38,7 @@
       ]
     },
     {
-      "detail": "https://github.com/Linxira-OS/packages",
+      "detail": "https://github.com/Linxira/packages",
       "lifecycle": "active",
       "name": "packages",
       "owns": [
@@ -48,7 +48,7 @@
       ]
     },
     {
-      "detail": "https://github.com/Linxira-OS/linxira-packages",
+      "detail": "https://github.com/Linxira/linxira-packages",
       "lifecycle": "active",
       "name": "linxira-packages",
       "owns": [
@@ -57,7 +57,7 @@
       ]
     },
     {
-      "detail": "https://github.com/Linxira-OS/linxira-keys",
+      "detail": "https://github.com/Linxira/linxira-keys",
       "lifecycle": "active",
       "name": "linxira-keys",
       "owns": [
@@ -67,7 +67,7 @@
     },
     {
       "desc": "Reviewed software catalog and schema for Linxira OS",
-      "detail": "https://github.com/Linxira-OS/linxira-catalog",
+      "detail": "https://github.com/Linxira/linxira-catalog",
       "lifecycle": "active",
       "name": "linxira-catalog",
       "owns": [
@@ -83,7 +83,7 @@
         "/usr/bin/linxira-components"
       ],
       "desc": "Catalog-bound transaction planning and receipt backend for Linxira OS",
-      "detail": "https://github.com/Linxira-OS/linxira-components",
+      "detail": "https://github.com/Linxira/linxira-components",
       "lifecycle": "active",
       "name": "linxira-components",
       "owns": [
@@ -96,7 +96,7 @@
     },
     {
       "desc": "Catalog-bound application and capability manager for Linxira OS",
-      "detail": "https://github.com/Linxira-OS/linxira-package-center",
+      "detail": "https://github.com/Linxira/linxira-package-center",
       "lifecycle": "active",
       "name": "linxira-package-center",
       "owns": [
@@ -106,7 +106,7 @@
     },
     {
       "desc": "Nested capability bundle and component manager for Linxira OS",
-      "detail": "https://github.com/Linxira-OS/linxira-component-manager",
+      "detail": "https://github.com/Linxira/linxira-component-manager",
       "lifecycle": "active",
       "name": "linxira-component-manager",
       "owns": [
@@ -116,7 +116,7 @@
     },
     {
       "desc": "User-level game library and compatibility manager for Linxira OS",
-      "detail": "https://github.com/Linxira-OS/linxira-gaming-manager",
+      "detail": "https://github.com/Linxira/linxira-gaming-manager",
       "lifecycle": "active",
       "name": "linxira-gaming-manager",
       "owns": [
@@ -127,7 +127,7 @@
     },
     {
       "desc": "System update notifier and maintenance assistant for Linxira OS",
-      "detail": "https://github.com/Linxira-OS/linxira-update",
+      "detail": "https://github.com/Linxira/linxira-update",
       "lifecycle": "active",
       "name": "linxira-update",
       "owns": [
@@ -138,7 +138,7 @@
     },
     {
       "desc": "First-online completion workflow for Linxira OS",
-      "detail": "https://github.com/Linxira-OS/linxira-completion-agent",
+      "detail": "https://github.com/Linxira/linxira-completion-agent",
       "lifecycle": "active",
       "name": "linxira-completion-agent",
       "owns": [
@@ -149,7 +149,7 @@
     },
     {
       "desc": "Linxira hardware detection and driver configuration tool (full CHWD port)",
-      "detail": "https://github.com/Linxira-OS/linxira-hwd-detector",
+      "detail": "https://github.com/Linxira/linxira-hwd-detector",
       "lifecycle": "active",
       "name": "linxira-hwd-detector",
       "owns": [
@@ -160,7 +160,7 @@
     },
     {
       "desc": "Hardware driver reporting, fixed planning, and root-owned diagnostics for Linxira OS",
-      "detail": "https://github.com/Linxira-OS/linxira-hardware-driver-manager",
+      "detail": "https://github.com/Linxira/linxira-hardware-driver-manager",
       "lifecycle": "active",
       "name": "linxira-hardware-driver-manager",
       "owns": [
@@ -171,7 +171,7 @@
     },
     {
       "desc": "Fixed-policy kernel, boot, and initramfs reporting for Linxira OS",
-      "detail": "https://github.com/Linxira-OS/linxira-kernel-manager",
+      "detail": "https://github.com/Linxira/linxira-kernel-manager",
       "lifecycle": "active",
       "name": "linxira-kernel-manager",
       "owns": [
@@ -186,7 +186,7 @@
         "/usr/bin/linxira-recovery-diagnostics-gui"
       ],
       "desc": "Read-only recovery readiness, repair planning, and support bundles for Linxira OS",
-      "detail": "https://github.com/Linxira-OS/linxira-recovery-diagnostics",
+      "detail": "https://github.com/Linxira/linxira-recovery-diagnostics",
       "lifecycle": "active",
       "name": "linxira-recovery-diagnostics",
       "owns": [
@@ -198,7 +198,7 @@
     },
     {
       "desc": "Crash capture, triage, and user-approved agent wake-up for Linxira OS",
-      "detail": "https://github.com/Linxira-OS/linxira-crash-watch",
+      "detail": "https://github.com/Linxira/linxira-crash-watch",
       "lifecycle": "active",
       "name": "linxira-crash-watch",
       "owns": [
@@ -209,7 +209,7 @@
     },
     {
       "desc": "Safe Plasma-native workstation control center for Linxira OS",
-      "detail": "https://github.com/Linxira-OS/linxira-welcome",
+      "detail": "https://github.com/Linxira/linxira-welcome",
       "lifecycle": "active",
       "name": "linxira-welcome",
       "owns": [
@@ -223,7 +223,7 @@
         "/usr/bin/linxira-config"
       ],
       "desc": "Configuration and diagnostics CLI for Linxira OS",
-      "detail": "https://github.com/Linxira-OS/linxira-config-hub",
+      "detail": "https://github.com/Linxira/linxira-config-hub",
       "lifecycle": "active",
       "name": "linxira-config-hub",
       "owns": [
@@ -236,7 +236,7 @@
       "privilege": "polkit"
     },
     {
-      "detail": "https://github.com/Linxira-OS/linxira-shell",
+      "detail": "https://github.com/Linxira/linxira-shell",
       "lifecycle": "active",
       "name": "linxira-shell",
       "owns": [
@@ -247,7 +247,7 @@
     },
     {
       "desc": "Canonical artwork and visual identity for Linxira OS",
-      "detail": "https://github.com/Linxira-OS/linxira-artwork",
+      "detail": "https://github.com/Linxira/linxira-artwork",
       "lifecycle": "active",
       "name": "linxira-artwork",
       "owns": [
@@ -257,7 +257,7 @@
       ]
     },
     {
-      "detail": "https://github.com/Linxira-OS/linxira-plymouth-theme",
+      "detail": "https://github.com/Linxira/linxira-plymouth-theme",
       "lifecycle": "active",
       "name": "linxira-plymouth-theme",
       "owns": [
@@ -266,7 +266,7 @@
     },
     {
       "desc": "Pacman hooks for Linxira OS system identification",
-      "detail": "https://github.com/Linxira-OS/linxira-hooks",
+      "detail": "https://github.com/Linxira/linxira-hooks",
       "lifecycle": "review-required",
       "name": "linxira-hooks",
       "owns": [
@@ -279,7 +279,7 @@
         "/usr/bin/linxira-wiki"
       ],
       "desc": "Official Linxira OS system handbook, readable by humans and AI agents",
-      "detail": "https://github.com/Linxira-OS/linxira-wiki",
+      "detail": "https://github.com/Linxira/linxira-wiki",
       "lifecycle": "active",
       "name": "linxira-wiki",
       "owns": [
@@ -288,16 +288,16 @@
       "privilege": "none"
     },
     {
-      "detail": "https://github.com/Linxira-OS/Linxira-OS.github.io",
+      "detail": "https://github.com/Linxira/Linxira.github.io",
       "lifecycle": "active",
-      "name": "Linxira-OS.github.io",
+      "name": "Linxira.github.io",
       "owns": [
         "public-website",
         "publication-endpoint"
       ]
     },
     {
-      "detail": "https://github.com/Linxira-OS/linxira-wsl",
+      "detail": "https://github.com/Linxira/linxira-wsl",
       "lifecycle": "active",
       "name": "linxira-wsl",
       "owns": [
@@ -306,13 +306,13 @@
       ]
     },
     {
-      "detail": "https://github.com/Linxira-OS/linxira-hello",
+      "detail": "https://github.com/Linxira/linxira-hello",
       "lifecycle": "deprecated",
       "name": "linxira-hello",
       "owns": []
     },
     {
-      "detail": "https://github.com/Linxira-OS/linxira-iso",
+      "detail": "https://github.com/Linxira/linxira-iso",
       "lifecycle": "deprecated",
       "name": "linxira-iso",
       "owns": []
@@ -342,7 +342,7 @@
       ]
     },
     {
-      "detail": "https://github.com/Linxira-OS/linxira-skills",
+      "detail": "https://github.com/Linxira/linxira-skills",
       "lifecycle": "independent",
       "name": "linxira-skills",
       "owns": [
@@ -351,7 +351,7 @@
     },
     {
       "desc": "Linxira Bio SDK - local-first bioinformatics toolkit (CLI + engine)",
-      "detail": "https://github.com/Linxira-OS/linxira-bio-sdk",
+      "detail": "https://github.com/Linxira/linxira-bio-sdk",
       "lifecycle": "independent",
       "name": "linxira-bio-sdk",
       "owns": [
@@ -359,7 +359,7 @@
       ]
     },
     {
-      "detail": "https://github.com/Linxira-OS/linxira-knowledge-base",
+      "detail": "https://github.com/Linxira/linxira-knowledge-base",
       "lifecycle": "independent",
       "name": "linxira-knowledge-base",
       "owns": [
@@ -368,7 +368,7 @@
     },
     {
       "desc": "Linxira Zeta suite: zetacode, zetaide and Zeta Terminal",
-      "detail": "https://github.com/Linxira-OS/linxira-zeta",
+      "detail": "https://github.com/Linxira/linxira-zeta",
       "lifecycle": "independent",
       "name": "linxira-zeta",
       "owns": [
@@ -376,7 +376,7 @@
       ]
     },
     {
-      "detail": "https://github.com/Linxira-OS/TSP-sdk",
+      "detail": "https://github.com/Linxira/TSP-sdk",
       "lifecycle": "independent",
       "name": "TSP-sdk",
       "owns": [
@@ -384,7 +384,7 @@
       ]
     },
     {
-      "detail": "https://github.com/Linxira-OS/linxira-fish-config",
+      "detail": "https://github.com/Linxira/linxira-fish-config",
       "lifecycle": "deleted",
       "name": "linxira-fish-config",
       "owns": [
@@ -392,7 +392,7 @@
       ]
     },
     {
-      "detail": "https://github.com/Linxira-OS/linxira-zsh-config",
+      "detail": "https://github.com/Linxira/linxira-zsh-config",
       "lifecycle": "deleted",
       "name": "linxira-zsh-config",
       "owns": [
@@ -400,7 +400,7 @@
       ]
     },
     {
-      "detail": "https://github.com/Linxira-OS/linxira-gnome-settings",
+      "detail": "https://github.com/Linxira/linxira-gnome-settings",
       "lifecycle": "deleted",
       "name": "linxira-gnome-settings",
       "owns": [
@@ -408,7 +408,7 @@
       ]
     },
     {
-      "detail": "https://github.com/Linxira-OS/linxira-kde-settings",
+      "detail": "https://github.com/Linxira/linxira-kde-settings",
       "lifecycle": "deleted",
       "name": "linxira-kde-settings",
       "owns": [
@@ -416,7 +416,7 @@
       ]
     },
     {
-      "detail": "https://github.com/Linxira-OS/linxira-hypr-noctalia",
+      "detail": "https://github.com/Linxira/linxira-hypr-noctalia",
       "lifecycle": "deleted",
       "name": "linxira-hypr-noctalia",
       "owns": [
@@ -424,7 +424,7 @@
       ]
     },
     {
-      "detail": "https://github.com/Linxira-OS/linxira-niri-noctalia",
+      "detail": "https://github.com/Linxira/linxira-niri-noctalia",
       "lifecycle": "deleted",
       "name": "linxira-niri-noctalia",
       "owns": [
@@ -432,7 +432,7 @@
       ]
     },
     {
-      "detail": "https://github.com/Linxira-OS/linxira-settings",
+      "detail": "https://github.com/Linxira/linxira-settings",
       "lifecycle": "deleted",
       "name": "linxira-settings",
       "owns": [
@@ -440,7 +440,7 @@
       ]
     },
     {
-      "detail": "https://github.com/Linxira-OS/linxira-wallpapers",
+      "detail": "https://github.com/Linxira/linxira-wallpapers",
       "lifecycle": "deleted",
       "name": "linxira-wallpapers",
       "owns": [

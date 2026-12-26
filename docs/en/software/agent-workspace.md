@@ -42,7 +42,7 @@ linxira-crash investigate <id>          # start zetacode for one crash event in 
 
 Both `linxira-config agent open system` and `linxira-crash open` start an agent only when the user explicitly runs them. No background process starts Zeta automatically or spends tokens on its own.
 
-The [Welcome](https://github.com/Linxira-OS/linxira-welcome) Home page also exposes fixed entries for both workspaces: each has an "Open folder" button and an "Open new Zeta session" button. Opening the folder ensures the directory exists and opens it in the file manager; every Zeta click opens a fresh terminal and starts a **separate** `zetacode` process and session, never reusing an existing window.
+The [Welcome](https://github.com/Linxira/linxira-welcome) Home page also exposes fixed entries for both workspaces: each has an "Open folder" button and an "Open new Zeta session" button. Opening the folder ensures the directory exists and opens it in the file manager; every Zeta click opens a fresh terminal and starts a **separate** `zetacode` process and session, never reusing an existing window.
 
 ### The `system` workspace
 
@@ -114,6 +114,6 @@ The guard registers **snapshot targets**, not agent workspaces; conversely, an a
 ## Further design
 
 The `debug` workspace layout and triage rules are in
-[`linxira-crash-watch`](https://github.com/Linxira-OS/linxira-crash-watch)
+[`linxira-crash-watch`](https://github.com/Linxira/linxira-crash-watch)
 `document/crash-watch-design.md`. The `system` workspace command surface is in
-the [`linxira-config-hub`](https://github.com/Linxira-OS/linxira-config-hub) `README.md`.
+the [`linxira-config-hub`](https://github.com/Linxira/linxira-config-hub) `README.md`.

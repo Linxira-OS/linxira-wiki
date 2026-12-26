@@ -97,5 +97,5 @@ CHWD 工具面，不应作为日常驱动的提权入口。
 ## 深入设计
 
 上游出处与 fork 点见仓库的 `UPSTREAM.md`；当前行为与边界见
-[`linxira-hwd-detector` README](https://github.com/Linxira-OS/linxira-hwd-detector/blob/main/README.md)。
+[`linxira-hwd-detector` README](https://github.com/Linxira/linxira-hwd-detector/blob/main/README.md)。
 维护者约定见仓库的 `AGENTS.md`。许可为 GPL-3.0-only。

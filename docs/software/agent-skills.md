@@ -157,7 +157,7 @@ profile：
 
 ## 深入设计
 
-- 安装器与布局：[`linxira-skills`](https://github.com/Linxira-OS/linxira-skills)
+- 安装器与布局：[`linxira-skills`](https://github.com/Linxira/linxira-skills)
   仓库的 `docs/INSTALLATION_ARCHITECTURE.md` 与 `docs/SKILL_LOADING_POLICY.md`。
 - 工作区物化：`linxira-crash-watch` 仓库的 `src/linxira_crash_watch/workspace.py`。
 - 系统技能与清单：`linxira-config-hub` 仓库的 `agent/` 目录。

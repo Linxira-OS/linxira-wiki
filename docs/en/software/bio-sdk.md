@@ -119,8 +119,8 @@ atoms.
 ## Further design
 
 The repository and product overview are at
-[Linxira-OS/linxira-bio-sdk](https://github.com/Linxira-OS/linxira-bio-sdk); the
+[Linxira/linxira-bio-sdk](https://github.com/Linxira/linxira-bio-sdk); the
 authoritative usage and SDK documentation is that repository's
-[GitHub Wiki](https://github.com/Linxira-OS/linxira-bio-sdk/wiki); architecture, runtime
+[GitHub Wiki](https://github.com/Linxira/linxira-bio-sdk/wiki); architecture, runtime
 management, data formats and execution policy documents live in the repository's
-[docs/](https://github.com/Linxira-OS/linxira-bio-sdk/tree/main/docs) directory.
+[docs/](https://github.com/Linxira/linxira-bio-sdk/tree/main/docs) directory.

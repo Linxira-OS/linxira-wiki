@@ -181,8 +181,8 @@ family (no network). The user's home is writable so the first run can create the
 
 ## Deeper design
 
-Crash classification, queue advancement, batch layout and the `dumpRef` resolution rules are in [crash-watch-design.md](https://github.com/Linxira-OS/linxira-crash-watch/blob/main/document/crash-watch-design.md).
+Crash classification, queue advancement, batch layout and the `dumpRef` resolution rules are in [crash-watch-design.md](https://github.com/Linxira/linxira-crash-watch/blob/main/document/crash-watch-design.md).
 
 | Project | Repository |
 |---|---|
-| Crash Watch | [`linxira-crash-watch`](https://github.com/Linxira-OS/linxira-crash-watch) |
+| Crash Watch | [`linxira-crash-watch`](https://github.com/Linxira/linxira-crash-watch) |

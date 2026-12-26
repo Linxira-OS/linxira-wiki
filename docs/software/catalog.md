@@ -67,9 +67,9 @@ Schema 是严格的：顶层 `additionalProperties` 为 `false`，契约之外�
 | 消费方 | 用途 |
 |---|---|
 | 安装器 | 安装期的桌面、应用与组件选择 |
-| [Package Center](https://github.com/Linxira-OS/linxira-package-center) | 已安装状态与软件呈现 |
-| [Component Manager](https://github.com/Linxira-OS/linxira-component-manager) | 运行时、工具与能力状态 |
-| [Completion Agent](https://github.com/Linxira-OS/linxira-completion-agent) | 首次联网后的补齐计划 |
+| [Package Center](https://github.com/Linxira/linxira-package-center) | 已安装状态与软件呈现 |
+| [Component Manager](https://github.com/Linxira/linxira-component-manager) | 运行时、工具与能力状态 |
+| [Completion Agent](https://github.com/Linxira/linxira-completion-agent) | 首次联网后的补齐计划 |
 | [Components](components.md) | 从叶子 ID 生成事务计划 |
 
 维护者的校验入口：
@@ -95,5 +95,5 @@ python -m unittest discover -s tests -v
 ## 深入设计
 
 数据与 schema 见
-[`linxira-catalog`](https://github.com/Linxira-OS/linxira-catalog)；
+[`linxira-catalog`](https://github.com/Linxira/linxira-catalog)；
 事务如何消费叶子 ID 见 [Components](components.md)。
